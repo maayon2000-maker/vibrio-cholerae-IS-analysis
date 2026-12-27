@@ -1,0 +1,298 @@
+genome	is_id	IS_family	hit_gene	gene_family	sign	hit_gene_product	IS_call_containing_hit_gene	its_IS_family
+GCF_000006745.1	GCF_000006745.1_IS003	IS3	KJIDOJ_00244	KFHJOG_02653	4 none of these signs	Transferase		
+GCF_000006745.1	GCF_000006745.1_IS011	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_000016245.1	GCF_000016245.1_IS004	IS3	EDMJLD_03504	EDMJLD_03504	4 none of these signs	hypothetical protein		
+GCF_000021625.1	GCF_000021625.1_IS018	IS3	EDMJLD_03504	EDMJLD_03504	4 none of these signs	hypothetical protein		
+GCF_000022585.1	GCF_000022585.1_IS020	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_000166455.1	GCF_000166455.1_IS010	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_000250855.1	GCF_000250855.1_IS003	IS3	KJIDOJ_00244	KFHJOG_02653	4 none of these signs	Transferase		
+GCF_000250855.1	GCF_000250855.1_IS012	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_000275645.1	GCF_000275645.1_IS014	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_000765415.1	GCF_000765415.1_IS012	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_000829215.1	GCF_000829215.1_IS007	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_000829215.1	GCF_000829215.1_IS012	IS3	HBCFGM_03022	ACMILJ_03058	4 none of these signs	VOC domain-containing protein		
+GCF_000829215.1	GCF_000829215.1_IS019	IS3	ACMILJ_03531	KKBIHK_03514	4 none of these signs	Outer membrane protein W		
+GCF_000963555.1	GCF_000963555.1_IS016	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_000963555.1	GCF_000963555.1_IS022	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_000969235.1	GCF_000969235.1_IS005	IS5	DOFEPA_03013	DOFEPA_03013	4 none of these signs	CD-NTase-associated protein 12/Pycsar effector protein TIR domain-containing protein		
+GCF_000969265.1	GCF_000969265.1_IS004	IS4	FPEMFC_03471	BCCJFD_00308	4 none of these signs	Ribonuclease R		
+GCF_000969265.1	GCF_000969265.1_IS005	IS5	FPEMFC_03465	ACMILJ_03529	4 none of these signs	Sensory box protein		
+GCF_000969265.1	GCF_000969265.1_IS006	IS4	KMINFB_03594	ACMILJ_03403	4 none of these signs	hypothetical protein		
+GCF_000969265.1	GCF_000969265.1_IS013	IS5	ONMPKI_03463	ONMPKI_03463	4 none of these signs	5'-nucleotidase		
+GCF_000969265.1	GCF_000969265.1_IS014	IS5	IGAMEM_03321	KKBIHK_03124	4 none of these signs	hypothetical protein		
+GCF_000969265.1	GCF_000969265.1_IS021	IS4	JAPPPA_00448	ACMILJ_00893	4 none of these signs	DUF3549 domain-containing protein		
+GCF_000969265.1	GCF_000969265.1_IS031	IS5	JFJCLN_02546	IGAMEM_01517	1 hit gene inside an ISEScan IS call	H repeat-associated protein	GCF_053220535.1_IS017	ISAS1
+GCF_001250235.2	GCF_001250235.2_IS003	IS3	KJIDOJ_00244	KFHJOG_02653	4 none of these signs	Transferase		
+GCF_001250235.2	GCF_001250235.2_IS011	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_001318185.1	GCF_001318185.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_001318185.1	GCF_001318185.1_IS014	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_001683415.1	GCF_001683415.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_001887395.1	GCF_001887395.1_IS010	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_001887415.1	GCF_001887415.1_IS010	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_001887435.1	GCF_001887435.1_IS010	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_001887455.1	GCF_001887455.1_IS010	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_001887475.1	GCF_001887475.1_IS006	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_001887515.1	GCF_001887515.1_IS008	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_001887615.1	GCF_001887615.1_IS008	IS3	ACMILJ_01749	ACMILJ_01749	4 none of these signs	type I site-specific deoxyribonuclease		
+GCF_001887615.1	GCF_001887615.1_IS009	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_001887615.1	GCF_001887615.1_IS013	IS3	ACMILJ_03173	ACMILJ_03173	4 none of these signs	putative pyrophosphatase		
+GCF_001887635.1	GCF_001887635.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_001887655.1	GCF_001887655.1_IS007	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_002073335.2	GCF_002073335.2_IS010	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_002073335.2	GCF_002073335.2_IS017	IS3	KJIDOJ_00244	KFHJOG_02653	4 none of these signs	Transferase		
+GCF_002313025.1	GCF_002313025.1_IS032	IS5	HHKGCF_03161	JAPPPA_03118	4 none of these signs	DUF4238 domain-containing protein		
+GCF_002313025.1	GCF_002313025.1_IS033	IS66	LJAODJ_03491	GHIEKK_01595	2 family has a member inside an ISEScan IS call	hypothetical protein		
+GCF_002749635.1	GCF_002749635.1_IS010	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_002892855.1	GCF_002892855.1_IS011	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_002892855.1	GCF_002892855.1_IS013	IS3	GGOPMA_00185	ACMILJ_00185	4 none of these signs	Tyr recombinase domain-containing protein		
+GCF_002946655.1	GCF_002946655.1_IS010	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_002997215.1	GCF_002997215.1_IS011	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_002997215.1	GCF_002997215.1_IS013	IS3	GGOPMA_00185	ACMILJ_00185	4 none of these signs	Tyr recombinase domain-containing protein		
+GCF_003063785.1	GCF_003063785.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_003063785.1	GCF_003063785.1_IS010	IS3	KJIDOJ_00244	KFHJOG_02653	4 none of these signs	Transferase		
+GCF_003097695.1	GCF_003097695.1_IS011	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_003097695.1	GCF_003097695.1_IS013	IS3	GGOPMA_00185	ACMILJ_00185	4 none of these signs	Tyr recombinase domain-containing protein		
+GCF_003591575.1	GCF_003591575.1_IS005	ISAS1	ACMILJ_02358	ACMILJ_02358	4 none of these signs	Retron Vc95 putative ATPase		
+GCF_003591575.1	GCF_003591575.1_IS008	IS3	CDEDKK_00082	ACMILJ_01812	4 none of these signs	hybrid sensor histidine kinase/response regulator CqsR		
+GCF_003591575.1	GCF_003591575.1_IS015	ISAS1	EDMJLD_02240	ACMILJ_01324	4 none of these signs	Lipoprotein		
+GCF_003591575.1	GCF_003591575.1_IS023	IS3	PGKMJH_02668	PGKMJH_02668	4 none of these signs	Integrase		
+GCF_003591575.1	GCF_003591575.1_IS026	IS3	NHDGNO_01081	GGOPMA_00529	1 hit gene inside an ISEScan IS call	Integrase catalytic domain-containing protein	GCF_047221425.1_IS010	IS3
+GCF_003591575.1	GCF_003591575.1_IS037	IS3	OGKCHC_03288	GHIEKK_01595	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_053220515.1_IS016	IS30
+GCF_003719755.1	GCF_003719755.1_IS017	IS6	HDGNIM_03958	NCMJGF_03852	4 none of these signs	Resolvase/invertase-type recombinase catalytic domain-containing protein		
+GCF_003719755.1	GCF_003719755.1_IS026	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_003719755.1	GCF_003719755.1_IS028	IS256	CJLKME_01192	ACMILJ_00991	4 none of these signs	hypothetical protein		
+GCF_003719755.1	GCF_003719755.1_IS033	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_003719755.1	GCF_003719755.1_IS035	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_003719755.1	GCF_003719755.1_IS039	IS3	ACMILJ_00509	HBCFGM_02307	2 family has a member inside an ISEScan IS call	Inovirus Gp2 family protein		
+GCF_004328575.1	GCF_004328575.1_IS011	IS3	PBDBAI_00755	DOKOHI_03209	4 none of these signs	DUF3800 domain-containing protein		
+GCF_008369605.1	GCF_008369605.1_IS014	IS5	GHIEKK_02504	GHIEKK_02504	4 none of these signs	HEPN domain-containing protein		
+GCF_009646135.1	GCF_009646135.1_IS004	IS3	EDMJLD_03504	EDMJLD_03504	4 none of these signs	hypothetical protein		
+GCF_009762895.1	GCF_009762895.1_IS013	IS4	ONMPKI_01654	FHBCLA_02546	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_009763045.1_IS022	IS4
+GCF_009762895.1	GCF_009762895.1_IS026	IS4	ONMPKI_01654	FHBCLA_02546	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_009763045.1_IS022	IS4
+GCF_009762945.1	GCF_009762945.1_IS007	IS4	ACMILJ_03670	ACMILJ_03670	4 none of these signs	Nucleoside transporter/FeoB GTPase Gate domain-containing protein		
+GCF_009762945.1	GCF_009762945.1_IS019	IS4	OLPJFP_02698	ACMILJ_00037	4 none of these signs	Sporulation control protein Spo0M		
+GCF_009762945.1	GCF_009762945.1_IS045	IS4	EDMJLD_02518	ACMILJ_01048	4 none of these signs	RNA polymerase sigma factor		
+GCF_009762945.1	GCF_009762945.1_IS056	IS4	ONMPKI_01654	FHBCLA_02546	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_009763045.1_IS022	IS4
+GCF_009762965.1	GCF_009762965.1_IS039	IS4	DOFEPA_01519	ACMILJ_01346	4 none of these signs	diguanylate cyclase		
+GCF_009762985.1	GCF_009762985.1_IS008	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_009763045.1	GCF_009763045.1_IS042	IS5	KJIDOJ_02856	ACMILJ_02954	4 none of these signs	cytolysin VCC		
+GCF_009763065.1	GCF_009763065.1_IS004	IS30	GJEEAM_01563	ACMILJ_01796	4 none of these signs	NYN domain-containing protein		
+GCF_009763065.1	GCF_009763065.1_IS015	IS5	LJAODJ_03703	LJAODJ_03703	4 none of these signs	hypothetical protein		
+GCF_009763665.1	GCF_009763665.1_IS010	IS21	IPJNPE_02578	PJCKGG_02604	1 hit gene inside an ISEScan IS call	Integrase catalytic domain-containing protein	GCF_018336415.1_IS012	IS21
+GCF_009763665.1	GCF_009763665.1_IS012	IS3	NHDGNO_03390	CDEDKK_03677	4 none of these signs	Histidine kinase		
+GCF_009763665.1	GCF_009763665.1_IS015	IS3	NGOFDM_01222	MBIAPD_00781	4 none of these signs	histidine kinase		
+GCF_009763945.1	GCF_009763945.1_IS010	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_009763945.1	GCF_009763945.1_IS012	IS3	GGOPMA_00185	ACMILJ_00185	4 none of these signs	Tyr recombinase domain-containing protein		
+GCF_009799825.1	GCF_009799825.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_009799825.1	GCF_009799825.1_IS005	IS256	ACMILJ_01752	ENINKD_01103	4 none of these signs	Type I restriction modification DNA specificity domain-containing protein		
+GCF_009799825.1	GCF_009799825.1_IS009	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_009799825.1	GCF_009799825.1_IS011	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_013085075.1	GCF_013085075.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_013085105.1	GCF_013085105.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_013085125.1	GCF_013085125.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_013085145.1	GCF_013085145.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_013085145.1	GCF_013085145.1_IS005	IS256	ACMILJ_01752	ENINKD_01103	4 none of these signs	Type I restriction modification DNA specificity domain-containing protein		
+GCF_013085145.1	GCF_013085145.1_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_013085145.1	GCF_013085145.1_IS013	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_013085165.1	GCF_013085165.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_013357605.1	GCF_013357605.1_IS015	IS30	EBBAPN_03075	HDGNIM_02942	4 none of these signs	DUF4760 domain-containing protein		
+GCF_013357605.1	GCF_013357605.1_IS016	IS30	EBBAPN_03075	HDGNIM_02942	4 none of these signs	DUF4760 domain-containing protein		
+GCF_013357625.1	GCF_013357625.1_IS017	IS3	ACMILJ_00254	ACMILJ_00254	1 hit gene inside an ISEScan IS call	Integrase catalytic domain-containing protein	GCF_000006745.1_IS003	IS3
+GCF_013357665.1	GCF_013357665.1_IS023	IS5	IGAMEM_03321	KKBIHK_03124	4 none of these signs	hypothetical protein		
+GCF_015168795.1	GCF_015168795.1_IS018	IS5	EBCLMK_02343	ACMILJ_00506	4 none of these signs	hypothetical protein		
+GCF_015482825.2	GCF_015482825.2_IS010	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_015482825.2	GCF_015482825.2_IS012	IS3	GGOPMA_00185	ACMILJ_00185	4 none of these signs	Tyr recombinase domain-containing protein		
+GCF_017948285.1	GCF_017948285.1_IS012	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_017948285.1	GCF_017948285.1_IS014	IS3	GGOPMA_00185	ACMILJ_00185	4 none of these signs	Tyr recombinase domain-containing protein		
+GCF_018336415.1	GCF_018336415.1_IS005	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_019704235.1	GCF_019704235.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_019704235.1	GCF_019704235.1_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_019704235.1	GCF_019704235.1_IS013	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_019704255.1	GCF_019704255.1_IS007	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_019704255.1	GCF_019704255.1_IS018	IS3	ACMILJ_03374	ACMILJ_03374	4 none of these signs	diguanylate cyclase		
+GCF_021431865.1	GCF_021431865.1_IS010	IS256	FMBGHD_00084	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000166455.1_IS004	new
+GCF_023169825.1	GCF_023169825.1_IS009	IS3	HBCFGM_03460	OELBFB_01252	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_015168795.1_IS026	IS4
+GCF_023169825.1	GCF_023169825.1_IS014	IS3	COCKKK_01328	COCKKK_01328	4 none of these signs	GmrSD restriction endonucleases N-terminal domain-containing protein		
+GCF_023169825.1	GCF_023169825.1_IS016	IS3	FCKPNE_01977	FCKPNE_01977	4 none of these signs	Fe3+-citrate ABC transporter substrate-binding protein		
+GCF_023169825.1	GCF_023169825.1_IS023	IS3	HHKGCF_01261	ACMILJ_01637	4 none of these signs	HAD superfamily hydrolase		
+GCF_023169825.1	GCF_023169825.1_IS024	IS3	OPKHPI_01451	HCKFBP_01413	4 none of these signs	Zona occludens toxin N-terminal domain-containing protein		
+GCF_023169825.1	GCF_023169825.1_IS028	IS5	IMJAGB_02070	OJBPOH_02075	4 none of these signs	Chitin synthase		
+GCF_024734685.1	GCF_024734685.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_024734685.1	GCF_024734685.1_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_024734685.1	GCF_024734685.1_IS013	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_025258925.1	GCF_025258925.1_IS013	IS481	DIEJML_00575	OELBFB_02043	4 none of these signs	DUF2628 domain-containing protein		
+GCF_025258945.1	GCF_025258945.1_IS013	IS481	DIEJML_00575	OELBFB_02043	4 none of these signs	DUF2628 domain-containing protein		
+GCF_026013235.1	GCF_026013235.1_IS012	IS3	KJIDOJ_00244	KFHJOG_02653	4 none of these signs	Transferase		
+GCF_026013235.1	GCF_026013235.1_IS020	IS3	PBDBAI_00755	DOKOHI_03209	4 none of these signs	DUF3800 domain-containing protein		
+GCF_030062725.1	GCF_030062725.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_030062725.1	GCF_030062725.1_IS019	IS200/IS605	NLDICA_03081	ACMILJ_03092	2 family has a member inside an ISEScan IS call	N-acetyltransferase domain-containing protein		
+GCF_030718725.1	GCF_030718725.1_IS008	IS256	CBEDGM_00959	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_009763825.1_IS005	new
+GCF_030718725.1	GCF_030718725.1_IS014	IS256	ACMILJ_01752	ENINKD_01103	4 none of these signs	Type I restriction modification DNA specificity domain-containing protein		
+GCF_030718725.1	GCF_030718725.1_IS015	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_030718745.1	GCF_030718745.1_IS008	IS256	CBEDGM_00959	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_009763825.1_IS005	new
+GCF_030718745.1	GCF_030718745.1_IS014	IS256	ACMILJ_01752	ENINKD_01103	4 none of these signs	Type I restriction modification DNA specificity domain-containing protein		
+GCF_030718745.1	GCF_030718745.1_IS015	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_030718765.1	GCF_030718765.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_030718765.1	GCF_030718765.1_IS005	IS256	ACMILJ_01752	ENINKD_01103	4 none of these signs	Type I restriction modification DNA specificity domain-containing protein		
+GCF_030718765.1	GCF_030718765.1_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_030718765.1	GCF_030718765.1_IS013	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_030718785.1	GCF_030718785.1_IS023	IS3	DLMGPE_01160	GHIEKK_01038	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_053220495.1_IS009	IS481
+GCF_032841535.3	GCF_032841535.3_IS003	IS3	OGKCHC_03288	GHIEKK_01595	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_053220515.1_IS016	IS30
+GCF_032841535.3	GCF_032841535.3_IS015	ISAS1	OBPEJM_02867	MBIAPD_00781	4 none of these signs	histidine kinase		
+GCF_033803245.2	GCF_033803245.2_IS004	IS3	PLOFEC_03558	DIEJML_03132	4 none of these signs	hypothetical protein		
+GCF_033803245.2	GCF_033803245.2_IS007	IS4	HCKFBP_03648	GHIEKK_02722	4 none of these signs	Two component signal transduction system controlling the osmosenstive K+ channel response regulator KdpE		
+GCF_033803245.2	GCF_033803245.2_IS017	IS3	LEPGLL_01449	DOFEPA_01478	4 none of these signs	DUF4123 domain-containing protein		
+GCF_034008165.1	GCF_034008165.1_IS014	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_034008165.1	GCF_034008165.1_IS021	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_034008175.1	GCF_034008175.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_034008175.1	GCF_034008175.1_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_037101305.1	GCF_037101305.1_IS018	IS3	HPKAKD_02272	EGNDKM_00965	4 none of these signs	ATP-dependent endonuclease		
+GCF_037101305.1	GCF_037101305.1_IS020	IS3	ACMILJ_03037	ACMILJ_03037	4 none of these signs	HNH endonuclease		
+GCF_037101305.1	GCF_037101305.1_IS021	IS3	GJEEAM_03345	GJEEAM_03345	4 none of these signs	O-methyltransferase		
+GCF_037101305.1	GCF_037101305.1_IS028	IS3	PFALCG_00056	PFALCG_00056	4 none of these signs	Sigma-70%2C region 4		
+GCF_040412195.1	GCF_040412195.1_IS017	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_040556435.1	GCF_040556435.1_IS003	IS3	BCCJFD_03179	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_040735825.1	GCF_040735825.1_IS015	IS5	HBCFGM_01288	ACMILJ_01589	4 none of these signs	diguanylate cyclase		
+GCF_040735825.1	GCF_040735825.1_IS018	IS5	FPEMFC_02026	KFGCBL_01956	4 none of these signs	hypothetical protein		
+GCF_040735825.1	GCF_040735825.1_IS024	IS5	NCMIKK_03157	NCMIKK_03157	4 none of these signs	NACHT-associated inactive Restriction Endonuclease 2 domain-containing protein		
+GCF_040735825.1	GCF_040735825.1_IS027	IS5	ONMPKI_03463	ONMPKI_03463	4 none of these signs	5'-nucleotidase		
+GCF_040735825.1	GCF_040735825.1_IS029	IS5	BCCJFD_00677	PIHCOJ_03529	2 family has a member inside an ISEScan IS call	Vat family streptogramin A O-acetyltransferase		
+GCF_040735825.1	GCF_040735825.1_IS034	IS5	NIGOFA_03082	ACMILJ_03178	4 none of these signs	Carboxylesterase NlhH		
+GCF_040805305.1	GCF_040805305.1_IS035	IS3	CDEDKK_03676	CDEDKK_03676	4 none of these signs	Response receiver domain-containing protein		
+GCF_040805305.1	GCF_040805305.1_IS040	IS4	LNJIAK_03128	OPKHPI_03219	4 none of these signs	histidine kinase		
+GCF_040805305.1	GCF_040805305.1_IS043	IS3	OGKCHC_03288	GHIEKK_01595	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_053220515.1_IS016	IS30
+GCF_040805305.1	GCF_040805305.1_IS046	IS3	HDGNIM_01954	HDGNIM_01954	4 none of these signs	hypothetical protein		
+GCF_041834225.2	GCF_041834225.2_IS002	IS3	ACMILJ_00509	HBCFGM_02307	2 family has a member inside an ISEScan IS call	Inovirus Gp2 family protein		
+GCF_041834225.2	GCF_041834225.2_IS009	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_041834225.2	GCF_041834225.2_IS014	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_042604665.1	GCF_042604665.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_042604665.1	GCF_042604665.1_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_043754845.1	GCF_043754845.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043755855.1	GCF_043755855.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043756065.1	GCF_043756065.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043756335.1	GCF_043756335.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043757505.1	GCF_043757505.1_IS004	new	ACMILJ_00549	HLLHOD_00299	4 none of these signs	LysM domain-containing protein		
+GCF_043757815.1	GCF_043757815.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043758405.1	GCF_043758405.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043759795.1	GCF_043759795.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043760105.1	GCF_043760105.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043760675.1	GCF_043760675.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043762865.1	GCF_043762865.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043763295.1	GCF_043763295.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043763905.1	GCF_043763905.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043765735.1	GCF_043765735.1_IS009	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043766185.1	GCF_043766185.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043766185.1	GCF_043766185.1_IS011	IS3	ACMILJ_00179	PGKMJH_02672	4 none of these signs	cyclic AMP-GMP synthase		
+GCF_043766185.1	GCF_043766185.1_IS012	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043766185.1	GCF_043766185.1_IS020	IS3	ACMILJ_00179	PGKMJH_02672	4 none of these signs	cyclic AMP-GMP synthase		
+GCF_043766955.1	GCF_043766955.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_043769025.1	GCF_043769025.1_IS007	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_044343085.1	GCF_044343085.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_044343165.1	GCF_044343165.1_IS002	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_044343165.1	GCF_044343165.1_IS017	IS3	KHLKAM_03653	KHLKAM_03653	4 none of these signs	hypothetical protein		
+GCF_044784405.1	GCF_044784405.1_IS017	IS3	KKBIHK_01240	ACMILJ_01643	4 none of these signs	two-component system response regulator VieA		
+GCF_044784405.1	GCF_044784405.1_IS024	IS4	ACMILJ_00694	ACMILJ_00694	4 none of these signs	Sodium-dependent phosphate transporte		
+GCF_044784405.1	GCF_044784405.1_IS055	IS3	MBIAPD_03109	MBIAPD_03109	4 none of these signs	hypothetical protein		
+GCF_044905045.1	GCF_044905045.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_044905045.1	GCF_044905045.1_IS020	new	DGODPI_03844	DGODPI_03844	4 none of these signs	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA2		
+GCF_044905055.1	GCF_044905055.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_045689275.1	GCF_045689275.1_IS014	IS200/IS605	ENGHHM_03154	HANNCC_02908	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_013357765.1_IS021	IS200/IS605
+GCF_045689325.1	GCF_045689325.1_IS007	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_045689325.1	GCF_045689325.1_IS009	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_046736365.1	GCF_046736365.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_047221425.1	GCF_047221425.1_IS021	IS3	PFALCG_01100	OELBFB_02050	3 family has a member annotated transposase/IS	hypothetical protein		
+GCF_047221425.1	GCF_047221425.1_IS023	IS3	ACMILJ_02054	ACMILJ_02054	4 none of these signs	Signal transduction histidine kinase		
+GCF_047221425.1	GCF_047221425.1_IS031	IS3	OLPJFP_02784	FJLLDK_03385	4 none of these signs	TonB-dependent receptor		
+GCF_047221425.1	GCF_047221425.1_IS037	IS3	HPKAKD_02874	PIHCOJ_03639	4 none of these signs	hypothetical protein		
+GCF_047221425.1	GCF_047221425.1_IS041	IS3	ACMILJ_02943	ACMILJ_02943	4 none of these signs	C4-dicarboxylate transporter		
+GCF_047221425.1	GCF_047221425.1_IS042	IS4	NHDGNO_03390	CDEDKK_03677	4 none of these signs	Histidine kinase		
+GCF_047524955.2	GCF_047524955.2_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_047524955.2	GCF_047524955.2_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_050500225.1	GCF_050500225.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_050500225.1	GCF_050500225.1_IS013	IS256	CBEDGM_00959	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_009763825.1_IS005	new
+GCF_051046905.1	GCF_051046905.1_IS008	IS3	DIEJML_00569	FJLLDK_02029	4 none of these signs	GH26 domain-containing protein		
+GCF_051046905.1	GCF_051046905.1_IS025	IS3	FHBCLA_03034	FHBCLA_03034	4 none of these signs	hypothetical protein		
+GCF_051903285.1	GCF_051903285.1_IS021	IS3	EDMJLD_03504	EDMJLD_03504	4 none of these signs	hypothetical protein		
+GCF_051903295.1	GCF_051903295.1_IS012	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_051903295.1	GCF_051903295.1_IS022	IS3	EDMJLD_03504	EDMJLD_03504	4 none of these signs	hypothetical protein		
+GCF_052271875.1	GCF_052271875.1_IS021	IS3	EDMJLD_03504	EDMJLD_03504	4 none of these signs	hypothetical protein		
+GCF_052545415.1	GCF_052545415.1_IS010	IS481	FPNANL_03358	FPNANL_03358	4 none of these signs	Cyclic di-GMP phosphodiesterase response regulator RpfG		
+GCF_052956585.1	GCF_052956585.1_IS002	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_052956585.1	GCF_052956585.1_IS013	IS256	CBEDGM_00959	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_009763825.1_IS005	new
+GCF_053202865.1	GCF_053202865.1_IS004	IS630	NPPBIH_03039	APJNOB_02346	4 none of these signs	hypothetical protein		
+GCF_053220495.1	GCF_053220495.1_IS015	IS91	KNJLHE_02162	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_053220495.1	GCF_053220495.1_IS018	IS5	ACMILJ_00526	ACMILJ_00526	4 none of these signs	AraC family transcriptional regulator		
+GCF_053220555.1	GCF_053220555.1_IS005	IS3	BCCJFD_02616	ACMILJ_01913	4 none of these signs	CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase		
+GCF_053220555.1	GCF_053220555.1_IS006	IS4	CJJLDD_01194	MBIAPD_00781	4 none of these signs	histidine kinase		
+GCF_053220555.1	GCF_053220555.1_IS016	IS3	AHDIEP_03382	AHDIEP_03382	4 none of these signs	hypothetical protein		
+GCF_053220555.1	GCF_053220555.1_IS032	IS3	PIHCOJ_03546	DIEJML_03026	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_053220555.1_IS021	IS110
+GCF_053220575.1	GCF_053220575.1_IS005	IS3	BCCJFD_02616	ACMILJ_01913	4 none of these signs	CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase		
+GCF_053220575.1	GCF_053220575.1_IS031	IS3	PIHCOJ_03546	DIEJML_03026	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_053220555.1_IS021	IS110
+GCF_053220575.1	GCF_053220575.1_IS047	IS3	AHDIEP_03382	AHDIEP_03382	4 none of these signs	hypothetical protein		
+GCF_053220585.1	GCF_053220585.1_IS021	IS5	HBCFGM_03150	ACMILJ_03259	4 none of these signs	hypothetical protein		
+GCF_053220585.1	GCF_053220585.1_IS022	IS5	HBCFGM_02997	HBCFGM_02997	4 none of these signs	hypothetical protein		
+GCF_053220585.1	GCF_053220585.1_IS023	IS5	EFNBLC_03051	APJNOB_03663	4 none of these signs	PD-(D/E)XK nuclease superfamily protein		
+GCF_053220635.1	GCF_053220635.1_IS006	IS5	EBCLMK_02343	ACMILJ_00506	4 none of these signs	hypothetical protein		
+GCF_053220655.1	GCF_053220655.1_IS008	IS5	ACMILJ_00909	ACMILJ_00909	4 none of these signs	Tetratricopeptide repeat-containing protein		
+GCF_053220655.1	GCF_053220655.1_IS031	IS5	OGKCHC_03255	OGKCHC_03255	4 none of these signs	hypothetical protein		
+GCF_053220655.1	GCF_053220655.1_IS044	IS3	ENOGFL_03177	GHIEKK_01581	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_900185995.1_IS024	IS5
+GCF_053220675.1	GCF_053220675.1_IS013	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_053220675.1	GCF_053220675.1_IS017	IS5	EBCLMK_02343	ACMILJ_00506	4 none of these signs	hypothetical protein		
+GCF_053220695.1	GCF_053220695.1_IS021	IS5	EBCLMK_02343	ACMILJ_00506	4 none of these signs	hypothetical protein		
+GCF_053220715.1	GCF_053220715.1_IS003	IS5	OGKCHC_00951	ACMILJ_01926	4 none of these signs	PvcA protein		
+GCF_053220715.1	GCF_053220715.1_IS006	IS5	OELBFB_02046	ACMILJ_01769	4 none of these signs	MPN domain-containing protein		
+GCF_053220715.1	GCF_053220715.1_IS008	IS5	OGKCHC_01098	KKBIHK_01085	4 none of these signs	hypothetical protein		
+GCF_053220715.1	GCF_053220715.1_IS014	IS3	KKBIHK_01493	APJNOB_00987	4 none of these signs	diguanylate cyclase		
+GCF_053220715.1	GCF_053220715.1_IS015	IS5	APJNOB_00942	ACMILJ_01324	4 none of these signs	Lipoprotein		
+GCF_053220715.1	GCF_053220715.1_IS020	IS91	HHMDKJ_02217	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_053220715.1	GCF_053220715.1_IS026	IS5	EBCLMK_02343	ACMILJ_00506	4 none of these signs	hypothetical protein		
+GCF_053220715.1	GCF_053220715.1_IS027	IS3	OELBFB_02647	OELBFB_02647	4 none of these signs	UDP-N-acetyl-alpha-D-glucosamine C6 dehydratase		
+GCF_053220715.1	GCF_053220715.1_IS028	IS5	HHKGCF_02199	HHKGCF_02199	1 hit gene inside an ISEScan IS call	Integrase catalytic domain-containing protein	GCF_002313025.1_IS014	IS3
+GCF_053220715.1	GCF_053220715.1_IS038	IS3	OGKCHC_03349	ACMILJ_03195	4 none of these signs	Nucleotide pyrophosphatase		
+GCF_055389885.1	GCF_055389885.1_IS001	IS4	OLPJFP_02698	ACMILJ_00037	4 none of these signs	Sporulation control protein Spo0M		
+GCF_055389885.1	GCF_055389885.1_IS008	IS4	ONMPKI_01654	FHBCLA_02546	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_009763045.1_IS022	IS4
+GCF_056770475.1	GCF_056770475.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_056770475.1	GCF_056770475.1_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_056770485.1	GCF_056770485.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_056770485.1	GCF_056770485.1_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_056770485.1	GCF_056770485.1_IS013	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_056770535.1	GCF_056770535.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_056770535.1	GCF_056770535.1_IS011	IS256	CBEDGM_00959	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_009763825.1_IS005	new
+GCF_056770535.1	GCF_056770535.1_IS024	IS6	ALHFHF_03953	ALHFHF_03953	2 family has a member inside an ISEScan IS call	Macrolide 2'-phosphotransferase I repressor A%2C erythromycin resistance repressor protein		
+GCF_056770545.1	GCF_056770545.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_056770545.1	GCF_056770545.1_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_056770545.1	GCF_056770545.1_IS013	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_056770575.1	GCF_056770575.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_056770575.1	GCF_056770575.1_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_056770575.1	GCF_056770575.1_IS013	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_060677145.1	GCF_060677145.1_IS010	IS3	FPHNHC_01131	ACMILJ_01742	4 none of these signs	Integrase		
+GCF_060677145.1	GCF_060677145.1_IS012	IS3	HDGNIM_01102	ACMILJ_01441	4 none of these signs	Replication initiation factor family protein		
+GCF_060677145.1	GCF_060677145.1_IS022	ISL3	GIBADD_01099	FMBGHD_00112	4 none of these signs	Nucleotidyl transferase AbiEii toxin%2C Type IV TA system		
+GCF_060677145.1	GCF_060677145.1_IS031	IS3	HHKGCF_02986	ACMILJ_02892	4 none of these signs	Ferredoxin--NAD(P)(+) reductase (Naphthalene dioxygenase ferredoxin-specific)		
+GCF_060677145.1	GCF_060677145.1_IS037	IS4	LNJIAK_03128	OPKHPI_03219	4 none of these signs	histidine kinase		
+GCF_060677145.1	GCF_060677145.1_IS048	IS3	KNJLHE_03342	HHKGCF_03166	4 none of these signs	hypothetical protein		
+GCF_060679445.1	GCF_060679445.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_060679445.1	GCF_060679445.1_IS010	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_060679445.1	GCF_060679445.1_IS012	IS91	HJEPDM_02836	HJEPDM_02836	2 family has a member inside an ISEScan IS call	chloramphenicol/florfenicol efflux MFS transporter FloR		
+GCF_061140355.1	GCF_061140355.1_IS003	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_062080417.1	GCF_062080417.1_IS018	IS5	OLPJFP_03694	GHIEKK_01577	4 none of these signs	Lysozyme inhibitor LprI-like N-terminal domain-containing protein		
+GCF_900185995.1	GCF_900185995.1_IS016	IS4	KKILEG_03154	KKILEG_03154	4 none of these signs	Toxin VasX N-terminal region domain-containing protein		
+GCF_900185995.1	GCF_900185995.1_IS022	IS481	KFGCBL_02930	GHIEKK_02520	4 none of these signs	Acetyltransferase		
+GCF_900324435.1	GCF_900324435.1_IS002	IS3	ENOGFL_00084	ENOGFL_00084	4 none of these signs	hypothetical protein		
+GCF_900324435.1	GCF_900324435.1_IS008	IS1634	MBIAPD_00781	MBIAPD_00781	4 none of these signs	histidine kinase		
+GCF_900324435.1	GCF_900324435.1_IS010	IS1634	MKPBOI_01250	APJNOB_01171	4 none of these signs	RND efflux pump membrane fusion protein barrel-sandwich domain-containing protein		
+GCF_900324435.1	GCF_900324435.1_IS013	IS3	HHKGCF_01467	IGAMEM_02696	2 family has a member inside an ISEScan IS call	Lipoprotein		
+GCF_900324435.1	GCF_900324435.1_IS023	IS1634	DIEJML_00578	PLOFEC_02005	4 none of these signs	NERD domain-containing protein		
+GCF_900324435.1	GCF_900324435.1_IS027	IS1634	NHDGNO_00511	ACMILJ_00260	4 none of these signs	Metallo-beta-lactamase family protein		
+GCF_900324435.1	GCF_900324435.1_IS030	IS3	IMJAGB_02802	ENOGFL_02656	4 none of these signs	MarR family protein		
+GCF_900324435.1	GCF_900324435.1_IS031	IS1634	AHDIEP_02647	ACMILJ_00198	4 none of these signs	ATP-binding cassette domain-containing protein		
+GCF_900324435.1	GCF_900324435.1_IS032	IS3	DIEJML_02860	ACMILJ_02880	4 none of these signs	glycerophosphodiester phosphodiesterase		
+GCF_900324435.1	GCF_900324435.1_IS033	IS3	DIEJML_02776	PLOFEC_02883	4 none of these signs	Maltoporin		
+GCF_937000105.1	GCF_937000105.1_IS004	IS3	ONMPKI_03602	ONMPKI_03602	4 none of these signs	Tape measure protein N-terminal domain-containing protein		
+GCF_937000105.1	GCF_937000105.1_IS011	IS256	HJEPDM_02827	CBEDGM_00959	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_000022585.1_IS019	new
+GCF_937000115.1	GCF_937000115.1_IS011	IS3	HBCFGM_03460	OELBFB_01252	1 hit gene inside an ISEScan IS call	hypothetical protein	GCF_015168795.1_IS026	IS4
+GCF_937000115.1	GCF_937000115.1_IS015	IS3	COCKKK_01328	COCKKK_01328	4 none of these signs	GmrSD restriction endonucleases N-terminal domain-containing protein		
+GCF_937000115.1	GCF_937000115.1_IS017	IS3	FCKPNE_01977	FCKPNE_01977	4 none of these signs	Fe3+-citrate ABC transporter substrate-binding protein		
+GCF_937000115.1	GCF_937000115.1_IS022	IS3	HHKGCF_01261	ACMILJ_01637	4 none of these signs	HAD superfamily hydrolase		
+GCF_937000115.1	GCF_937000115.1_IS027	IS5	IMJAGB_02070	OJBPOH_02075	4 none of these signs	Chitin synthase		
+GCF_937000115.1	GCF_937000115.1_IS042	IS3	ENOGFL_02654	HBCFGM_02307	2 family has a member inside an ISEScan IS call	Inovirus Gp2 family protein		
