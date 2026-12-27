@@ -1,0 +1,27 @@
+IS with a spanning protein hit (duplicate genome GCF_900205735.1 left out): 297
+families: 122; labels not found: 0; hit genes whose family differs from their label's family: 0; hit genes without a GFF3 line or contig map: 0
+genomes whose contig_N names were mapped to accessions (lengths checked): 182; genomes where the map failed: 0 []
+
+IS hits by sign of an IS-related hit protein:
+  1 hit gene inside an ISEScan IS call                   44  (14.8%)
+  2 family has a member inside an ISEScan IS call        23  (7.7%)
+  3 family has a member annotated transposase/IS          1  (0.3%)
+  4 none of these signs                                 229  (77.1%)
+
+Of the 44 hits under sign 1, the IS call containing the hit gene has the SAME IS family as the interrupting IS in 8, a different family in 36.
+
+Families hit by 3 or more IS (label | n IS | n genomes | members | members inside IS call | members annotated transposase | partition | top member products):
+ONMPKI_03602 | 86 | 84 | 4 | 0 | 0 | cloud | Tape measure protein N-terminal domain-containing protein x4
+CBEDGM_00959 | 25 | 25 | 45 | 32 | 0 | shell | hypothetical protein x45
+HJEPDM_02836 | 15 | 15 | 44 | 2 | 0 | shell | chloramphenicol/florfenicol efflux MFS transporter FloR x43; chloramphenicol/florfenicol efflux MFS transporter FloR2 x1
+KFHJOG_02653 | 6 | 6 | 112 | 0 | 0 | shell | Transferase x77; hypothetical protein x35
+EDMJLD_03504 | 6 | 6 | 1 | 0 | 0 | cloud | hypothetical protein x1
+ACMILJ_00185 | 6 | 6 | 114 | 0 | 0 | shell | Tyr recombinase domain-containing protein x95; hypothetical protein x19
+ENINKD_01103 | 5 | 5 | 101 | 0 | 0 | shell | Type I restriction modification DNA specificity domain-containing protein x96; hypothetical protein x5
+ACMILJ_00506 | 5 | 5 | 94 | 0 | 0 | shell | hypothetical protein x94
+GHIEKK_01595 | 4 | 4 | 200 | 197 | 171 | shell | Transposase x171; hypothetical protein x28; Integrase core domain protein x1
+FHBCLA_02546 | 4 | 3 | 198 | 193 | 191 | shell | IS4 family ISVa18 transposase x142; Transposase x14; Transposase DNA-binding x13
+MBIAPD_00781 | 4 | 4 | 190 | 0 | 0 | persistent | histidine kinase x168; hypothetical protein x21; ATP-binding protein x1
+HBCFGM_02307 | 3 | 3 | 92 | 2 | 0 | shell | Inovirus Gp2 family protein x84; hypothetical protein x8
+
+wrote ./interrupt_flags_v3.tsv

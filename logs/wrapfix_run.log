@@ -1,0 +1,68 @@
+==== 1/5 labels with wrap-around fix ====
+rgp_status
+  inside                             2647
+  no                                 1288
+  partial_edge                       515
+flank_partition
+--
+baseline: RGP bp = 96471109 of 744262971 bp in the genomes with an IS (13.0%)
+wrote /mnt/e/Self Project/vibrio cholerae IS/is_pangenome_wrapfix.tsv
+==== 2/5 all IS ====
+main_set  all   between_genes_both_persistent              n_between= 3298 obs=0.271 exp=0.614 [0.571,0.658] p=0.0020
+main_set  all   between_genes_both_accessory               n_between= 3298 obs=0.521 exp=0.235 [0.198,0.275] p=0.0020
+main_set  all   in_RGP_given_between                       n_between= 3298 obs=0.678 exp=0.248 [0.209,0.289] p=0.0020
+main_set  chr1  between_genes_both_persistent              n_between= 1666 obs=0.379 exp=0.738 [0.675,0.801] p=0.0020
+main_set  chr1  between_genes_both_accessory               n_between= 1666 obs=0.421 exp=0.098 [0.056,0.143] p=0.0020
+main_set  chr1  in_RGP_given_between                       n_between= 1666 obs=0.544 exp=0.108 [0.065,0.156] p=0.0020
+main_set  chr2  between_genes_both_persistent              n_between= 1556 obs=0.168 exp=0.552 [0.488,0.612] p=0.0020
+main_set  chr2  between_genes_both_accessory               n_between= 1556 obs=0.611 exp=0.304 [0.247,0.362] p=0.0020
+main_set  chr2  in_RGP_given_between                       n_between= 1556 obs=0.807 exp=0.317 [0.256,0.374] p=0.0020
+==== 3/5 without interrupting IS ====
+main_set  all   between_genes_both_persistent              n_between= 3019 obs=0.284 exp=0.607 [0.562,0.653] p=0.0020
+main_set  all   between_genes_both_accessory               n_between= 3019 obs=0.494 exp=0.241 [0.201,0.278] p=0.0020
+main_set  all   in_RGP_given_between                       n_between= 3019 obs=0.661 exp=0.254 [0.214,0.294] p=0.0020
+main_set  chr1  between_genes_both_persistent              n_between= 1456 obs=0.417 exp=0.736 [0.667,0.806] p=0.0020
+main_set  chr1  between_genes_both_accessory               n_between= 1456 obs=0.363 exp=0.099 [0.057,0.147] p=0.0020
+main_set  chr1  in_RGP_given_between                       n_between= 1456 obs=0.499 exp=0.110 [0.064,0.161] p=0.0020
+main_set  chr2  between_genes_both_persistent              n_between= 1489 obs=0.169 exp=0.550 [0.487,0.610] p=0.0020
+main_set  chr2  between_genes_both_accessory               n_between= 1489 obs=0.602 exp=0.306 [0.252,0.366] p=0.0020
+main_set  chr2  in_RGP_given_between                       n_between= 1489 obs=0.804 exp=0.319 [0.263,0.382] p=0.0020
+==== 4/5 lineage 99.9 ====
+main_set: 3019 IS -> 1553 unique insertion events (cluster_ANI99.9; 76 groups contain IS)
+main_set  all   between_genes_both_persistent              n_between= 1553 obs=0.348 exp=0.608 [0.541,0.675] p=0.0020
+main_set  all   between_genes_both_accessory               n_between= 1553 obs=0.431 exp=0.240 [0.185,0.299] p=0.0020
+main_set  all   in_RGP_given_between                       n_between= 1553 obs=0.557 exp=0.255 [0.196,0.312] p=0.0020
+main_set  chr1  between_genes_both_persistent              n_between=  862 obs=0.464 exp=0.736 [0.641,0.822] p=0.0020
+main_set  chr1  between_genes_both_accessory               n_between=  862 obs=0.300 exp=0.096 [0.042,0.163] p=0.0020
+main_set  chr1  in_RGP_given_between                       n_between=  862 obs=0.399 exp=0.105 [0.048,0.173] p=0.0020
+main_set  chr2  between_genes_both_persistent              n_between=  642 obs=0.218 exp=0.540 [0.449,0.631] p=0.0020
+main_set  chr2  between_genes_both_accessory               n_between=  642 obs=0.576 exp=0.321 [0.229,0.410] p=0.0020
+main_set  chr2  in_RGP_given_between                       n_between=  642 obs=0.737 exp=0.338 [0.243,0.431] p=0.0020
+sens_set: 3859 IS -> 1978 unique insertion events (cluster_ANI99.9; 76 groups contain IS)
+==== 5/5 lineage 99.99 ====
+main_set: 3019 IS -> 2053 unique insertion events (cluster_ANI99.99; 112 groups contain IS)
+main_set  all   between_genes_both_persistent              n_between= 2053 obs=0.319 exp=0.612 [0.554,0.668] p=0.0020
+main_set  all   between_genes_both_accessory               n_between= 2053 obs=0.459 exp=0.236 [0.187,0.285] p=0.0020
+main_set  all   in_RGP_given_between                       n_between= 2053 obs=0.606 exp=0.250 [0.199,0.299] p=0.0020
+main_set  chr1  between_genes_both_persistent              n_between= 1093 obs=0.439 exp=0.734 [0.656,0.807] p=0.0020
+main_set  chr1  between_genes_both_accessory               n_between= 1093 obs=0.332 exp=0.101 [0.052,0.154] p=0.0020
+main_set  chr1  in_RGP_given_between                       n_between= 1093 obs=0.451 exp=0.111 [0.062,0.167] p=0.0020
+main_set  chr2  between_genes_both_persistent              n_between=  906 obs=0.193 exp=0.549 [0.466,0.629] p=0.0020
+main_set  chr2  between_genes_both_accessory               n_between=  906 obs=0.589 exp=0.311 [0.239,0.385] p=0.0020
+main_set  chr2  in_RGP_given_between                       n_between=  906 obs=0.772 exp=0.326 [0.250,0.404] p=0.0020
+sens_set: 3859 IS -> 2593 unique insertion events (cluster_ANI99.99; 112 groups contain IS)
+==== export to figure_data_v2 ====
+writing to /mnt/e/Self Project/vibrio cholerae IS/figure_data_v2
+  genome_meta.tsv: 181 rows
+  fig1_is_per_genome_family.tsv: 1980 rows
+  fig1b_is_per_genome_chromosome.tsv: 748 rows
+  fig2_junction_tests.tsv: 144 rows
+  fig3_rgp_status.tsv: 190 rows
+  fig3_rgp_baseline.tsv: 1 rows
+  fig5_interrupt_by_class.tsv: 21 rows
+  fig5_interrupt_by_is_family.tsv: 21 rows
+  fig5_interrupted_gene_families.tsv: 122 rows
+done
+genomes	rgp_bp	genome_bp	rgp_share
+181	96471109	744262971	0.1296
+==== finished ====

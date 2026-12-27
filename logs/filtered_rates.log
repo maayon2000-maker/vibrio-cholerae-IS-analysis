@@ -1,0 +1,46 @@
+status values among the 4450 IS outside the duplicate genome:
+  no_spanning_hit                 4037
+  spanning_protein_hit             297
+  skipped_near_contig_end          116
+
+tested IS (no_spanning_hit + spanning_protein_hit): 4334   [expected 4,334 if the status words are as assumed]
+all spanning protein hits:                         297  (6.85%)
+without sign 1 (hit gene inside an IS call):       253  (5.84%)
+without signs 1 and 2 (for reference only):        230  (5.31%)
+
+Per IS family with at least 20 tested IS: tested | hits all (%) | hits without sign 1 (%)
+  IS3             1113 |  172 ( 15.5%) |  161 ( 14.5%)
+  IS200/IS605      763 |    2 (  0.3%) |    1 (  0.1%)
+  IS5              677 |   35 (  5.2%) |   33 (  4.9%)
+  IS4              524 |   19 (  3.6%) |   15 (  2.9%)
+  IS481            243 |    4 (  1.6%) |    4 (  1.6%)
+  IS30             203 |    3 (  1.5%) |    3 (  1.5%)
+  ISAS1            162 |    3 (  1.9%) |    3 (  1.9%)
+  new              127 |    2 (  1.6%) |    2 (  1.6%)
+  IS256            118 |   31 ( 26.3%) |    6 (  5.1%)
+  IS21             111 |    1 (  0.9%) |    0 (  0.0%)
+  IS91              71 |   15 ( 21.1%) |   15 ( 21.1%)
+  IS6               68 |    2 (  2.9%) |    2 (  2.9%)
+  IS110             47 |    0 (  0.0%) |    0 (  0.0%)
+  IS66              33 |    1 (  3.0%) |    1 (  3.0%)
+  IS630             31 |    1 (  3.2%) |    1 (  3.2%)
+
+distinct gene families hit: all 122; without sign 1 110
+families hit by 3 or more IS: all 12; without sign 1 9
+
+Top families without sign 1 (label | n IS | n genomes | hit gene product):
+  ONMPKI_03602 | 86 | 84 | Tape measure protein N-terminal domain-containing protein
+  HJEPDM_02836 | 15 | 15 | chloramphenicol/florfenicol efflux MFS transporter FloR
+  KFHJOG_02653 | 6 | 6 | Transferase
+  EDMJLD_03504 | 6 | 6 | hypothetical protein
+  ACMILJ_00185 | 6 | 6 | Tyr recombinase domain-containing protein
+  ENINKD_01103 | 5 | 5 | Type I restriction modification DNA specificity domain-containing protein
+  ACMILJ_00506 | 5 | 5 | hypothetical protein
+  MBIAPD_00781 | 4 | 4 | histidine kinase
+  HBCFGM_02307 | 3 | 3 | Inovirus Gp2 family protein
+  ONMPKI_03463 | 2 | 2 | 5'-nucleotidase
+  KKBIHK_03124 | 2 | 2 | hypothetical protein
+  ACMILJ_01324 | 2 | 2 | Lipoprotein
+  DOKOHI_03209 | 2 | 2 | DUF3800 domain-containing protein
+  ACMILJ_00037 | 2 | 2 | Sporulation control protein Spo0M
+  CDEDKK_03677 | 2 | 2 | Histidine kinase

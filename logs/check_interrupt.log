@@ -1,0 +1,36 @@
+=== A. Interruption totals ===
+with duplicate genome   : tested 4353, spanning hits 299, rate 6.87%
+without duplicate genome: tested 4334, spanning hits 297, rate 6.85%
+
+=== B. The spanning hits that sit in the duplicate genome ===
+  GCF_900205735.1_IS003 IS3 partial_overlap_host_gene GCF_000021605.1|KJIDOJ_00244 99.7
+  GCF_900205735.1_IS011 IS3 partial_overlap_host_gene GCF_009763045.1|ONMPKI_03602 99.6
+
+=== C. Per IS family, without duplicate (families with >= 20 tested IS) ===
+family  tested  hits  rate%
+  IS256        118    31   26.3
+  IS91          71    15   21.1
+  IS3         1113   172   15.5
+  IS5          677    35    5.2
+  IS4          524    19    3.6
+  IS630         31     1    3.2
+  IS66          33     1    3.0
+  IS6           68     2    2.9
+  ISAS1        162     3    1.9
+  IS481        243     4    1.6
+  new          127     2    1.6
+  IS30         203     3    1.5
+  IS21         111     1    0.9
+  IS200/IS605   763     2    0.3
+  IS110         47     0    0.0
+
+=== D. The IS21_259 cluster (all rows, with and without duplicate) ===
+columns: isescan_type, suspect_call, large_gt5kb, main_set, sens_set, sens_extra_new_p, duplicate_genome -> count
+  ('p', 'no', 'no', 'no', 'no', 'no', 'no') -> 102
+  ('p', 'yes', 'no', 'no', 'no', 'no', 'no') -> 79
+  ('c', 'no', 'no', 'yes', 'yes', 'no', 'no') -> 20
+  ('p', 'no', 'no', 'no', 'no', 'no', 'yes') -> 1
+
+=== E. Clusters of the type p calls that are NOT in the sensitivity set (not suspect, not large) ===
+sens_extra_new_p = no: total 102; top clusters [('IS21_259', 102)]
+sens_extra_new_p = yes: total 69; top clusters [('new_1', 44), ('new_299|new||protein:plasmid:120418', 15), ('new_150', 5), ('new_348', 3), ('new_343', 2)]

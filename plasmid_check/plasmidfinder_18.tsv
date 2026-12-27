@@ -1,0 +1,14 @@
+#FILE	SEQUENCE	START	END	STRAND	GENE	COVERAGE	COVERAGE_MAP	GAPS	%COVERAGE	%IDENTITY	DATABASE	ACCESSION	PRODUCT	RESISTANCE
+plasmid_check/other18_contigs.fna	GCF_000765415.1|NZ_CP007636.1	18018	18434	+	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	
+plasmid_check/other18_contigs.fna	GCF_003719755.1|NZ_CP033514.1	98298	98714	+	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	
+plasmid_check/other18_contigs.fna	GCF_013462495.1|NZ_CP040171.1	24174	24590	-	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	
+plasmid_check/other18_contigs.fna	GCF_019458465.1|NZ_CP080464.1	535	1099	+	IncU_1	1-565/565	===============	0/0	100.00	100.00	plasmidfinder	DQ401103	IncU_1__DQ401103	
+plasmid_check/other18_contigs.fna	GCF_034008165.1|NZ_CP134059.1	72800	73216	-	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	
+plasmid_check/other18_contigs.fna	GCF_037101305.1|NZ_AP028805.1	32630	33046	-	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	
+plasmid_check/other18_contigs.fna	GCF_042604665.1|NZ_CP158976.1	45	461	+	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	
+plasmid_check/other18_contigs.fna	GCF_044905045.1|NZ_CP173270.1	45	461	+	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	
+plasmid_check/other18_contigs.fna	GCF_044905055.1|NZ_CP173267.1	45	461	+	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	
+plasmid_check/other18_contigs.fna	GCF_047524955.2|NZ_CP194676.1	45	461	+	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	
+plasmid_check/other18_contigs.fna	GCF_056770475.1|NZ_JBWDFN010000003.1	45	461	+	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	
+plasmid_check/other18_contigs.fna	GCF_056770535.1|NZ_JBWDFJ010000003.1	45	461	+	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	
+plasmid_check/other18_contigs.fna	GCF_937000105.1|NZ_OW443149.1	45	461	+	IncA/C2_1	1-417/417	===============	0/0	100.00	100.00	plasmidfinder	JN157804	IncA/C2_1__JN157804	

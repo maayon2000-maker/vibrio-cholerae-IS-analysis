@@ -1,0 +1,17 @@
+built 28_chronly_modes.py
+==== nospan
+main_set: 2945 IS on chromosome 1 or 2 -> 2945 unique insertion events (cluster_ANI99.9)
+wrote /mnt/e/Self Project/vibrio cholerae IS/junction_chronly_nospan_results.tsv and /mnt/e/Self Project/vibrio cholerae IS/junction_chr1_vs_chr2_nospan_results.tsv
+==== all
+main_set: 3222 IS on chromosome 1 or 2 -> 3222 unique insertion events (cluster_ANI99.9)
+wrote /mnt/e/Self Project/vibrio cholerae IS/junction_chronly_all_results.tsv and /mnt/e/Self Project/vibrio cholerae IS/junction_chr1_vs_chr2_all_results.tsv
+wrote /mnt/e/Self Project/vibrio cholerae IS/figure_data_v3 | fig2 rows: 144
+saved fig1A_is_per_genome
+saved fig1B_is_per_family
+saved fig2_observed_vs_random
+saved fig2B_ratio_by_analysis
+saved fig3_rgp_status
+saved fig5A_interruption_by_family
+saved fig5B_interrupted_gene_families
+done - files are in /mnt/e/Self Project/vibrio cholerae IS/figures_v3 
+==== finished ====

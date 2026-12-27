@@ -1,0 +1,37 @@
+PART 1: all members of cluster new_1 (duplicate genome left out)
+members: 69 | genomes: 34
+ISEScan types: {'p': 64, 'c': 5}
+IS families: {'new': 69}
+length bp: min 1450, median 3069, max 10000
+members per genome: {2: 30, 4: 1, 3: 1, 1: 2} (copies: number of genomes)
+genome contig maps failing the length check: []
+genes inside each member (genes: number of members): {1: 64, 2: 3, 8: 2}
+products of genes inside members: {'hypothetical protein': 35, 'Transposase Tn3 family protein': 34, 'IS91-like element ISVsa3 family transposase': 2, 'Type VI secretion protein': 2, 'chloramphenicol/florfenicol efflux MFS transporter FloR': 2, 'Transcriptional regulator': 2, 'Transposase zinc-binding domain-containing protein': 2, 'aminoglycoside O-phosphotransferase APH(6)-Id': 2}
+
+PART 2: the interrupting IS and the nearest new_1 member in the same genome and contig
+GCF_000963555.1_IS016 NZ_CP009042.1 710550 711854 | nearest GCF_000963555.1_IS015 p 709113 710563 | gap bp -13 (negative = overlap)
+GCF_003719755.1_IS033 NZ_CP033515.1 2464524 2465828 | nearest GCF_003719755.1_IS034 p 2465785 2467278 | gap bp -43 (negative = overlap)
+GCF_009799825.1_IS009 NZ_CP047059.1 2375735 2377039 | nearest GCF_009799825.1_IS010 p 2376996 2378489 | gap bp -43 (negative = overlap)
+GCF_013085145.1_IS011 NZ_CP047301.1 2451379 2452683 | nearest GCF_013085145.1_IS012 p 2452640 2454133 | gap bp -43 (negative = overlap)
+GCF_019704235.1_IS011 NZ_AP024553.1 2486227 2487531 | nearest GCF_019704235.1_IS012 p 2487488 2488980 | gap bp -43 (negative = overlap)
+GCF_021431865.1_IS010 NZ_CP090399.1 2404324 2405628 | no new_1 member on this contig
+GCF_024734685.1_IS011 NZ_CP102927.1 2450987 2452291 | nearest GCF_024734685.1_IS012 p 2452248 2453741 | gap bp -43 (negative = overlap)
+GCF_030718725.1_IS008 NZ_CP132180.1 597996 599302 | nearest GCF_030718725.1_IS007 p 596560 598010 | gap bp -14 (negative = overlap)
+GCF_030718745.1_IS008 NZ_CP132187.1 598032 599338 | nearest GCF_030718745.1_IS007 p 596596 598046 | gap bp -14 (negative = overlap)
+GCF_030718765.1_IS011 NZ_CP132182.1 2506959 2508263 | nearest GCF_030718765.1_IS012 p 2508220 2509713 | gap bp -43 (negative = overlap)
+GCF_034008165.1_IS014 NZ_CP134058.1 1093422 1094726 | no new_1 member on this contig
+GCF_034008175.1_IS011 NZ_CP134060.1 2450978 2452282 | no new_1 member on this contig
+GCF_040412195.1_IS017 NZ_CP152071.1 1299547 1300851 | no new_1 member on this contig
+GCF_041834225.2_IS009 NZ_CM170609.1 808762 810066 | nearest GCF_041834225.2_IS008 p 807325 808775 | gap bp -13 (negative = overlap)
+GCF_042604665.1_IS011 NZ_CP158974.1 2450934 2452238 | no new_1 member on this contig
+GCF_047524955.2_IS011 NZ_CP194674.1 2450591 2451895 | no new_1 member on this contig
+GCF_050500225.1_IS013 NZ_CP191367.1 2124291 2125597 | nearest GCF_050500225.1_IS012 p 2122855 2124305 | gap bp -14 (negative = overlap)
+GCF_052956585.1_IS013 NZ_CP133104.1 2655528 2656834 | nearest GCF_052956585.1_IS012 p 2654092 2655542 | gap bp -14 (negative = overlap)
+GCF_056770475.1_IS011 NZ_CM165262.1 2463199 2464503 | no new_1 member on this contig
+GCF_056770485.1_IS011 NZ_CM165264.1 2458359 2459663 | nearest GCF_056770485.1_IS012 p 2459620 2461113 | gap bp -43 (negative = overlap)
+GCF_056770535.1_IS011 NZ_CM165267.1 2458387 2459693 | no new_1 member on this contig
+GCF_056770545.1_IS011 NZ_CM165269.1 2458527 2459831 | nearest GCF_056770545.1_IS012 p 2459788 2461281 | gap bp -43 (negative = overlap)
+GCF_056770575.1_IS011 NZ_CM165271.1 2458558 2459862 | nearest GCF_056770575.1_IS012 p 2459819 2461312 | gap bp -43 (negative = overlap)
+GCF_060679445.1_IS010 NZ_CM193001.1 2231078 2232382 | nearest GCF_060679445.1_IS011 p 2232339 2233832 | gap bp -43 (negative = overlap)
+GCF_937000105.1_IS011 NZ_OW443147.1 2455785 2457089 | no new_1 member on this contig
+summary of the 25 IS: {'overlaps or inside': 16, 'no member on this contig': 9}

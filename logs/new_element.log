@@ -1,0 +1,26 @@
+family CBEDGM_00959 hit genes ['CBEDGM_00959', 'FMBGHD_00084', 'HJEPDM_02827']
+interrupting IS: 25
+IS families: {'IS256': 25}
+ISEScan clusters: {'IS256_47': 25}
+ISEScan types: {'c': 25}
+IS length bp: min 1305, median 1305, max 1307
+identity percent: min 99.1, median 99.4, max 99.5
+alignment aa: min 234, median 356, max 436
+
+HIT GENE HJEPDM_02827 in GCF_000022585.1 | contig map checked: True
+   NC_012668.1 3040602 3041975 - about 457 aa | hypothetical protein
+   inside call GCF_000022585.1_IS019 | family new | cluster new_1 | type p | 3040602 3042116 | 1515 bp
+   genes inside that call:
+      HJEPDM_02827 3040602 3041975 - about 457 aa | hypothetical protein
+
+HIT GENE FMBGHD_00084 in GCF_000166455.1 | contig map checked: True
+   NC_016445.1 103303 104655 + about 450 aa | hypothetical protein
+   inside call GCF_000166455.1_IS004 | family new | cluster new_1 | type p | 103175 104625 | 1451 bp
+   genes inside that call:
+      FMBGHD_00084 103303 104655 + about 450 aa | hypothetical protein
+
+HIT GENE CBEDGM_00959 in GCF_009763825.1 | contig map checked: True
+   NZ_CP046840.1 1064285 1065898 - about 537 aa | hypothetical protein
+   inside call GCF_009763825.1_IS005 | family new | cluster new_1 | type p | 1064590 1066039 | 1450 bp
+   genes inside that call:
+      CBEDGM_00959 1064285 1065898 - about 537 aa | hypothetical protein

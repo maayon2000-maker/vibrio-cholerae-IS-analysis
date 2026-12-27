@@ -1,0 +1,16 @@
+old RGP file: /mnt/e/Self Project/vibrio cholerae IS/ppanggolin_out_unique/regions_of_genomic_plasticity.tsv
+new RGP file: /mnt/e/Self Project/vibrio cholerae IS/ppanggolin_out_noIS_run2/regions_of_genomic_plasticity.tsv
+RGPs: old 4168, new 4133
+RGP bases (all genomes): old 220,061,159,853 bp, new 210,061,775,273 bp, change -4.54%
+Comparison on bases left after masking the removed IS genes:
+  old RGP bases 220,059,009,164 bp; new RGP bases 210,059,882,640 bp
+  share of old RGP bases still in an RGP in the new run: 95.46%
+  share of new RGP bases that were already RGP in the old run: 100.00%
+Removed IS-named genes (position = gene midpoint):
+  removed genes: 5088
+  in old RGP: 3063  (60.2% of removed genes)
+  in new RGP: 2717  (53.4% of removed genes)
+  in old RGP and still in new RGP: 2717  (53.4% of removed genes)
+  in old RGP but NOT in new RGP: 346  (6.8% of removed genes)
+  not in old RGP but in new RGP: 0  (0.0% of removed genes)
+saved: noIS_rgp_comparison.tsv

@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Junction null CONDITIONAL on the junction lying between two genes. Writes NEW file <proj>/junction_between_genes_nospan_results.tsv
+Usage: python3 16_lineage_events.py <proj> <cluster_column e.g. cluster_ANI99.9> [n_permutations=1000]
+LINEAGE-AWARE: IS of the same family, in the same ANI group, with the same pair of neighbouring gene families
+(order ignored) count as ONE insertion event. All IS are still cut out; only representatives are counted."""
+import csv, collections, random, sys, bisect
+proj = sys.argv[1]; CLUCOL = sys.argv[2]; NPERM = int(sys.argv[3]) if len(sys.argv) > 3 else 1000
+P = f"{proj}/ppanggolin_out_unique"; random.seed(12345)
+tsv = lambda p: csv.DictReader(open(p), delimiter="\t")
+fam_part = {}
+for part in ("persistent", "shell", "cloud"):
+    for line in open(f"{P}/partitions/{part}.txt"):
+        if line.strip(): fam_part[line.strip()] = part
+gene_fam = {}
+for line in open(f"{P}/gene_families.tsv"):
+    f = line.rstrip("\n").split("\t"); gene_fam[f[1]] = f[0]
+def part_of(t): return fam_part.get(gene_fam.get(t), "other")
+rgp_by = collections.defaultdict(list)
+for r in tsv(f"{P}/regions_of_genomic_plasticity.tsv"):
+    rgp_by[(r["genome"], r["contig"])].append((int(r["start"]) - 1, int(r["stop"])))
+EXCL = {(r["genome"], r["is_id"]) for r in tsv(f"{proj}/is_interrupt.tsv") if r["status"] == "spanning_protein_hit"}
+iss = [r for r in tsv(f"{proj}/is_pangenome.tsv") if r["duplicate_genome"] == "no" and (r["genome"], r["is_id"]) not in EXCL]
+print("IS removed because a protein spans their junction:", len(EXCL))
+clu = {r["genome"]: r[CLUCOL] for r in csv.DictReader(open(f"{proj}/vibrio_ANI_clusters.csv"))}
+flank = {(r["genome"], r["is_id"]): (r["left_gene"], r["right_gene"]) for r in tsv(f"{proj}/flank_table.tsv")}
+def event_key(r):
+    g, i = r["genome"], r["is_id"]; lg, rg = flank.get((g, i), ("", ""))
+    lf, rf = gene_fam.get(lg), gene_fam.get(rg)
+    if g not in clu or lf is None or rf is None: return ("unique", g, i)
+    return (clu[g], r["family"]) + tuple(sorted((lf, rf)))
+def representatives(sel):
+    first = {}
+    for r in sorted(sel, key=lambda r: (r["genome"], r["is_id"])): first.setdefault(event_key(r), (r["genome"], r["is_id"]))
+    return set(first.values())
+genomes = sorted({r["genome"] for r in iss})
+def fixwrap(iv, L):   # region crossing the contig origin: start-1 > stop -> two pieces
+    out = []
+    for a, b in iv:
+        if a > b: out += [(a, L), (0, b)]
+        else: out.append((a, b))
+    return out
+RAW = {}; NG = [0, 0]
+for g in genomes:
+    o2b, length = {}, {}
+    for line in open(f"{proj}/bedtools_out/{g}/contig_map.tsv"):
+        b, o, l = line.rstrip("\n").split("\t")[:3]; o2b[o] = b; length[o] = int(l)
+    b2o = {v: k for k, v in o2b.items()}; genes = collections.defaultdict(list)
+    for line in open(f"{proj}/bedtools_out/{g}/genes_host.bed"):
+        f = line.rstrip("\n").split("\t"); c = b2o.get(f[0], f[0]); NG[0] += 1
+        if c not in length: continue
+        NG[1] += 1; genes[c].append((int(f[1]), int(f[2]), part_of(f[3])))
+    for c in length: RAW[(g, c)] = (length[c], genes.get(c, []), fixwrap(rgp_by.get((g, o2b[c]), []), length[c]))
+print(f"host genes read: {NG[0]} | matched to a known contig: {NG[1]}")
+if NG[0] == 0 or NG[1] < 0.99 * NG[0]: sys.exit("gene contig names do not match contig_map.tsv - stop and check")
+
+def merge(iv):
+    out = []
+    for a, b in sorted(iv):
+        if out and a <= out[-1][1]: out[-1][1] = max(out[-1][1], b)
+        else: out.append([a, b])
+    return out
+class Cut:
+    def __init__(self, key, is_iv):
+        L, genes, rgps = RAW[key]; self.m = merge(is_iv)
+        self.starts = [a for a, b in self.m]; self.cum = [0]
+        for a, b in self.m: self.cum.append(self.cum[-1] + b - a)
+        self.L = L - self.cum[-1]
+        gl = []
+        for gs, ge, p in genes:
+            a, b = self.f(gs), self.f(ge)
+            if b > a: gl.append((a, b, p))
+        gl.sort(); self.genes = gl; self.gs = [x[0] for x in gl]
+        self.maxlen = max([x[1] - x[0] for x in gl], default=0)
+        self.rgp = sorted((self.f(a), self.f(b)) for a, b in rgps); self.rs = [x[0] for x in self.rgp]
+    def f(self, x):
+        i = bisect.bisect_left(self.starts, x)
+        removed = self.cum[i]
+        if i > 0 and self.m[i - 1][1] > x: removed -= self.m[i - 1][1] - x
+        return x - removed
+    def classify(self, j):
+        span = None; left = right = None; lend = -1; rstart = 1 << 60
+        i = bisect.bisect_left(self.gs, j + 1) - 1
+        while i >= 0 and self.gs[i] >= j - self.maxlen:
+            a, b, p = self.genes[i]
+            if a < j < b: span = p
+            if b <= j and b > lend: lend, left = b, p
+            i -= 1
+        k = bisect.bisect_left(self.gs, j)
+        while k < len(self.gs) and self.gs[k] < rstart:
+            a, b, p = self.genes[k]
+            if a >= j: rstart, right = a, p; break
+            k += 1
+        if span: cat = "inside_gene_" + span
+        else:
+            t = (left, right)
+            if None in t or "other" in t: cat = "between_genes_other_or_contig_edge"
+            elif t == ("persistent", "persistent"): cat = "between_genes_both_persistent"
+            elif "persistent" in t: cat = "between_genes_persistent_plus_accessory"
+            else: cat = "between_genes_both_accessory"
+        r = bisect.bisect_right(self.rs, j) - 1
+        return cat, (r >= 0 and self.rgp[r][0] <= j <= self.rgp[r][1])
+CATS = ["inside_gene_persistent", "inside_gene_shell", "inside_gene_cloud", "inside_gene_other",
+        "between_genes_both_persistent", "between_genes_persistent_plus_accessory",
+        "between_genes_both_accessory", "between_genes_other_or_contig_edge", "in_RGP"]
+def tally(items):
+    t = dict.fromkeys(CATS, 0)
+    for cat, ins in items: t[cat] += 1; t["in_RGP"] += ins
+    return t
+BET = ["between_genes_both_persistent", "between_genes_persistent_plus_accessory",
+       "between_genes_both_accessory", "between_genes_other_or_contig_edge"]
+def props(items):
+    b = [(c, r) for c, r in items if c.startswith("between_genes")]
+    n = len(b)
+    if n == 0: return None
+    d = {c: sum(1 for x, _ in b if x == c) / n for c in BET}
+    d["in_RGP_given_between"] = sum(1 for _, r in b if r) / n
+    d["share_of_all_junctions_between_genes"] = n / len(items)
+    return d, n
+MEAS = BET + ["in_RGP_given_between", "share_of_all_junctions_between_genes"]
+OUTF = f"{proj}/junction_wrapfix_lineage_{CLUCOL}_results.tsv"
+out = open(OUTF, "w")
+out.write("set\tstratum\tmeasure\tn_events\tn_between_genes_observed\tobserved_proportion\texpected_mean\texpected_2.5%\texpected_97.5%\tp_two_sided\n")
+for setname in ("main_set", "sens_set"):
+    sel = [r for r in iss if r[setname] == "yes" and (r["genome"], r["contig"]) in RAW]
+    REP = representatives(sel)
+    print(f"{setname}: {len(sel)} IS -> {len(REP)} unique insertion events ({CLUCOL}; {len({clu.get(r['genome']) for r in sel})} groups contain IS)")
+    byc = collections.defaultdict(list)
+    for r in sel: byc[(r["genome"], r["contig"])].append((int(r["start_1based"]) - 1, int(r["end"]), r["contig_rank"], (r["genome"], r["is_id"]) in REP))
+    cuts = {k: Cut(k, [(a, b) for a, b, _, _ in v]) for k, v in byc.items()}
+    for stratum in ("all", "chr1", "chr2"):
+        obs_items, targets = [], []
+        for k, v in byc.items():
+            for a, b, rank, isrep in v:
+                if not isrep or (stratum != "all" and rank != stratum): continue
+                obs_items.append(cuts[k].classify(cuts[k].f(a))); targets.append(k)
+        if not obs_items: continue
+        op, nb = props(obs_items); sims = {m: [] for m in MEAS}
+        for _ in range(NPERM):
+            res = props([cuts[k].classify(random.randint(0, cuts[k].L)) for k in targets])
+            if res:
+                for m in MEAS: sims[m].append(res[0][m])
+        for m in MEAS:
+            v = sorted(sims[m]); mean = sum(v) / len(v)
+            lo, hi = v[int(0.025 * (len(v) - 1))], v[int(0.975 * (len(v) - 1))]
+            ge = sum(x >= op[m] for x in v); le = sum(x <= op[m] for x in v)
+            p = min(1.0, 2 * (min(ge, le) + 1) / (len(v) + 1))
+            out.write(f"{setname}\t{stratum}\t{m}\t{len(targets)}\t{nb}\t{op[m]:.4f}\t{mean:.4f}\t{lo:.4f}\t{hi:.4f}\t{p:.4f}\n")
+            print(f"{setname:9s} {stratum:5s} {m:42s} n_between={nb:5d} obs={op[m]:.3f} exp={mean:.3f} [{lo:.3f},{hi:.3f}] p={p:.4f}")
+out.close(); print("wrote", OUTF)

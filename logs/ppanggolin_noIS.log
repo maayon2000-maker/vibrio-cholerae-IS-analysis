@@ -1,0 +1,62 @@
+2026-12-26 17:47:16 utils.py:l209 INFO	Command: /home/ayon/miniconda3/envs/ppanggolin/bin/ppanggolin all --anno ppanggolin_noIS.list --output ppanggolin_out_noIS --cpu 8
+2026-12-26 17:47:16 utils.py:l212 INFO	PPanGGOLiN version: 2.3.2
+2026-12-26 17:47:16 utils.py:l1004 INFO	9 parameters have a non-default value.
+2026-12-26 17:47:16 utils.py:l1346 INFO	Reading ppanggolin_noIS.list to process genome files
+2026-12-26 17:47:16 annotate.py:l1391 INFO	Reading ppanggolin_noIS.list the list of genome files ...
+2026-12-26 17:47:16 utils.py:l1346 INFO	Reading ppanggolin_noIS.list to process genome files
+  0%|          | 0/181 [00:00<?, ?file/s]  1%|          | 1/181 [00:00<01:13,  2.44file/s]  3%|▎         | 5/181 [00:00<00:15, 11.73file/s]  5%|▍         | 9/181 [00:00<00:11, 14.74file/s]  7%|▋         | 12/181 [00:00<00:09, 17.26file/s]  9%|▉         | 16/181 [00:00<00:07, 21.44file/s] 10%|█         | 19/181 [00:01<00:08, 19.13file/s] 12%|█▏        | 22/181 [00:01<00:08, 19.52file/s] 14%|█▍        | 25/181 [00:01<00:07, 21.56file/s] 15%|█▌        | 28/181 [00:01<00:07, 20.94file/s] 17%|█▋        | 31/181 [00:01<00:07, 20.43file/s] 19%|█▉        | 34/181 [00:01<00:07, 20.78file/s] 20%|██        | 37/181 [00:01<00:06, 22.74file/s] 22%|██▏       | 40/181 [00:02<00:06, 21.83file/s] 24%|██▍       | 43/181 [00:02<00:06, 22.56file/s] 25%|██▌       | 46/181 [00:02<00:06, 22.21file/s] 27%|██▋       | 49/181 [00:02<00:05, 23.42file/s] 29%|██▊       | 52/181 [00:02<00:05, 23.76file/s] 30%|███       | 55/181 [00:02<00:05, 24.04file/s] 32%|███▏      | 58/181 [00:02<00:05, 22.68file/s] 34%|███▎      | 61/181 [00:03<00:05, 23.14file/s] 35%|███▌      | 64/181 [00:03<00:05, 21.76file/s] 37%|███▋      | 67/181 [00:03<00:08, 14.05file/s] 38%|███▊      | 69/181 [00:03<00:07, 15.02file/s] 39%|███▉      | 71/181 [00:03<00:07, 15.70file/s] 41%|████▏     | 75/181 [00:03<00:05, 20.79file/s] 43%|████▎     | 78/181 [00:04<00:04, 21.94file/s] 45%|████▍     | 81/181 [00:04<00:04, 21.60file/s] 46%|████▋     | 84/181 [00:04<00:07, 13.81file/s] 49%|████▉     | 89/181 [00:04<00:04, 19.31file/s] 51%|█████     | 92/181 [00:04<00:04, 18.26file/s] 52%|█████▏    | 95/181 [00:04<00:04, 20.01file/s] 55%|█████▍    | 99/181 [00:05<00:03, 23.99file/s] 56%|█████▋    | 102/181 [00:05<00:03, 23.18file/s] 58%|█████▊    | 105/181 [00:05<00:03, 23.96file/s] 60%|█████▉    | 108/181 [00:05<00:03, 24.08file/s] 61%|██████▏   | 111/181 [00:05<00:02, 24.17file/s] 64%|██████▎   | 115/181 [00:05<00:02, 26.70file/s] 65%|██████▌   | 118/181 [00:05<00:02, 23.67file/s] 67%|██████▋   | 121/181 [00:05<00:02, 24.29file/s] 69%|██████▉   | 125/181 [00:06<00:02, 25.69file/s] 71%|███████   | 128/181 [00:06<00:02, 24.30file/s] 72%|███████▏  | 131/181 [00:06<00:02, 24.26file/s] 75%|███████▍  | 135/181 [00:06<00:01, 27.47file/s] 76%|███████▌  | 138/181 [00:06<00:01, 26.03file/s] 78%|███████▊  | 141/181 [00:06<00:01, 24.08file/s] 80%|███████▉  | 144/181 [00:06<00:01, 24.29file/s] 82%|████████▏ | 148/181 [00:07<00:01, 26.38file/s] 83%|████████▎ | 151/181 [00:07<00:01, 26.32file/s] 85%|████████▌ | 154/181 [00:07<00:01, 24.26file/s] 87%|████████▋ | 157/181 [00:07<00:00, 24.63file/s] 88%|████████▊ | 160/181 [00:07<00:00, 25.44file/s] 90%|█████████ | 163/181 [00:07<00:00, 25.14file/s] 92%|█████████▏| 166/181 [00:07<00:00, 25.49file/s] 93%|█████████▎| 169/181 [00:07<00:00, 25.15file/s] 95%|█████████▌| 172/181 [00:07<00:00, 25.24file/s] 97%|█████████▋| 176/181 [00:08<00:00, 25.08file/s] 99%|█████████▉| 179/181 [00:08<00:00, 17.56file/s]100%|██████████| 181/181 [00:08<00:00, 21.35file/s]
+2026-12-26 17:47:25 annotate.py:l1266 INFO	No genetic code information found in the annotation files. Using the default translation table: 11.
+2026-12-26 17:47:25 annotate.py:l1435 INFO	gene identifiers used in the provided annotation files were unique, PPanGGOLiN will use them.
+2026-12-26 17:47:26 utils.py:l1675 WARNING	Missing required command: 'mmseqs' . This check was triggered in 'clustering' inside module 'ppanggolin.cluster.cluster'. Please install the missing command to ensure proper functionality of PPanGGOLiN.
+2026-12-26 17:47:26 writeSequences.py:l84 INFO	Writing all CDS sequences in /tmp/clustering_tmpdir__2026-12-26_17-47-26_PID3339jqld5ipp/nucleotide_sequences.fna
+0gene [00:00, ?gene/s]79496gene [00:00, 794905.80gene/s]168953gene [00:00, 853492.33gene/s]259031gene [00:00, 875077.74gene/s]349214gene [00:00, 885615.93gene/s]439284gene [00:00, 891035.55gene/s]529029gene [00:00, 893209.44gene/s]619329gene [00:00, 896402.70gene/s]650466gene [00:00, 885603.22gene/s]
+2026-12-26 17:47:26 cluster.py:l479 INFO	Clustering all of the genes sequences...
+2026-12-26 17:47:26 utils.py:l1675 WARNING	Missing required command: 'mmseqs' . This check was triggered in 'translate_genes' inside module 'ppanggolin.formats.writeSequences'. Please install the missing command to ensure proper functionality of PPanGGOLiN.
+2026-12-26 17:47:26 writeSequences.py:l118 INFO	Creating sequence database...
+Traceback (most recent call last):
+  File "/home/ayon/miniconda3/envs/ppanggolin/bin/ppanggolin", line 11, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/ayon/miniconda3/envs/ppanggolin/lib/python3.13/site-packages/ppanggolin/main.py", line 276, in main
+    ppanggolin.workflow.all.launch(args)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/ayon/miniconda3/envs/ppanggolin/lib/python3.13/site-packages/ppanggolin/workflow/all.py", line 478, in launch
+    launch_workflow(args, panrgp=True, panmodule=True)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayon/miniconda3/envs/ppanggolin/lib/python3.13/site-packages/ppanggolin/workflow/all.py", line 118, in launch_workflow
+    clustering(
+    ~~~~~~~~~~^
+        pangenome,
+        ^^^^^^^^^^
+    ...<9 lines>...
+        keep_tmp_files=args.cluster.keep_tmp,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ayon/miniconda3/envs/ppanggolin/lib/python3.13/site-packages/ppanggolin/cluster/cluster.py", line 480, in clustering
+    rep, tsv = first_clustering(
+               ~~~~~~~~~~~~~~~~^
+        sequence_path, tmp_path, cpu, code, coverage, identity, mode
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ayon/miniconda3/envs/ppanggolin/lib/python3.13/site-packages/ppanggolin/cluster/cluster.py", line 130, in first_clustering
+    seqdb = translate_genes(
+        sequences=sequences,
+    ...<3 lines>...
+        code=code,
+    )
+  File "/home/ayon/miniconda3/envs/ppanggolin/lib/python3.13/site-packages/ppanggolin/formats/writeSequences.py", line 142, in translate_genes
+    seq_nucdb = create_mmseqs_db(
+        [sequences] if isinstance(sequences, Path) else sequences,
+    ...<3 lines>...
+        db_type=2,
+    )
+  File "/home/ayon/miniconda3/envs/ppanggolin/lib/python3.13/site-packages/ppanggolin/formats/writeSequences.py", line 119, in create_mmseqs_db
+    run_subprocess(cmd, msg="MMSeqs createdb failed with the following error:\n")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ayon/miniconda3/envs/ppanggolin/lib/python3.13/site-packages/ppanggolin/utils.py", line 1596, in run_subprocess
+    raise FileNotFoundError(
+        f"Command '{cmd[0]}' not found. Please install it and try again."
+    )
+FileNotFoundError: Command 'mmseqs' not found. Please install it and try again.

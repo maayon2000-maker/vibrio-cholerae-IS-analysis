@@ -1,0 +1,18 @@
+locus tags needed: 133 | resolved to a product: 133
+wrote /mnt/e/Self Project/vibrio cholerae IS/figure_data_v3/fig5_interrupted_gene_families_named.tsv
+wrote R_scripts/make_figures_v4.R
+saved fig1A_is_per_genome
+saved fig1B_is_per_family
+saved fig2_observed_vs_random
+saved fig2B_ratio_by_analysis
+saved fig3_rgp_status
+saved fig5A_interruption_by_family
+saved fig5B_interrupted_gene_families
+done - files are in /mnt/e/Self Project/vibrio cholerae IS/figures_v4 
+gene_family	partition	n_IS	product
+ONMPKI_03602	cloud	87	Tape measure protein N-terminal domain-containing protein
+CBEDGM_00959	shell	25	hypothetical protein
+HJEPDM_02836	shell	15	chloramphenicol/florfenicol efflux MFS transporter FloR
+KFHJOG_02653	shell	7	Transferase
+EDMJLD_03504	cloud	6	hypothetical protein
+==== finished ====

@@ -1,0 +1,18 @@
+Families checked: FHBCLA_02546, GHIEKK_01595
+
+=== gene family FHBCLA_02546 | hit genes: ['ONMPKI_01654'] | rows in spanning_families: 4
+
+=== gene family GHIEKK_01595 | hit genes: ['LJAODJ_03491', 'OGKCHC_03288'] | rows in spanning_families: 4
+
+Hit gene LJAODJ_03491 | genome GCF_060677145.1 | contig contig_2 | 675450-675869 (-, 420 bp) | product: hypothetical protein
+   No ISEScan IS call overlaps this gene.
+
+Hit gene OGKCHC_03288 | genome GCF_053220515.1 | contig contig_2 | 614686-615270 (-, 585 bp) | product: hypothetical protein
+   No ISEScan IS call overlaps this gene.
+
+Hit gene ONMPKI_01654 | genome GCF_009763045.1 | contig contig_1 | 1740580-1741389 (-, 810 bp) | product: hypothetical protein
+   No ISEScan IS call overlaps this gene.
+
+IS that interrupt these genes:
+genome	is_id	IS_family	class	status	best_protein	pident	aa_len
+n IS rows: 0

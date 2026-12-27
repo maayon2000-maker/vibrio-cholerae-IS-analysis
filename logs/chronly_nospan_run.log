@@ -1,0 +1,53 @@
+IS removed because a protein spans their junction: 299
+host genes read: 681659 | matched to a known contig: 681659
+main_set: 2945 IS on chromosome 1 or 2 -> 2945 unique insertion events (cluster_ANI99.9)
+main_set  chromosomes between_genes_both_persistent              n_between= 2945 obs=0.291 exp=0.626 [0.578,0.671] p=0.0020
+main_set  chromosomes between_genes_persistent_plus_accessory    n_between= 2945 obs=0.199 exp=0.093 [0.064,0.122] p=0.0020
+main_set  chromosomes between_genes_both_accessory               n_between= 2945 obs=0.484 exp=0.222 [0.184,0.261] p=0.0020
+main_set  chromosomes between_genes_other_or_contig_edge         n_between= 2945 obs=0.026 exp=0.060 [0.039,0.083] p=0.0040
+main_set  chromosomes in_RGP_given_between                       n_between= 2945 obs=0.653 exp=0.234 [0.195,0.274] p=0.0020
+main_set  chromosomes share_of_all_junctions_between_genes       n_between= 2945 obs=1.000 exp=0.138 [0.126,0.150] p=0.0020
+main_set  chr1        between_genes_both_persistent              n_between= 1456 obs=0.417 exp=0.735 [0.668,0.806] p=0.0020
+main_set  chr1        between_genes_persistent_plus_accessory    n_between= 1456 obs=0.178 exp=0.065 [0.028,0.108] p=0.0020
+main_set  chr1        between_genes_both_accessory               n_between= 1456 obs=0.363 exp=0.100 [0.054,0.149] p=0.0020
+main_set  chr1        between_genes_other_or_contig_edge         n_between= 1456 obs=0.043 exp=0.100 [0.056,0.144] p=0.0080
+main_set  chr1        in_RGP_given_between                       n_between= 1456 obs=0.499 exp=0.111 [0.066,0.163] p=0.0020
+main_set  chr1        share_of_all_junctions_between_genes       n_between= 1456 obs=1.000 exp=0.113 [0.098,0.129] p=0.0020
+main_set  chr2        between_genes_both_persistent              n_between= 1489 obs=0.169 exp=0.552 [0.478,0.613] p=0.0020
+main_set  chr2        between_genes_persistent_plus_accessory    n_between= 1489 obs=0.220 exp=0.111 [0.073,0.156] p=0.0020
+main_set  chr2        between_genes_both_accessory               n_between= 1489 obs=0.602 exp=0.306 [0.248,0.364] p=0.0020
+main_set  chr2        between_genes_other_or_contig_edge         n_between= 1489 obs=0.009 exp=0.032 [0.012,0.055] p=0.0300
+main_set  chr2        in_RGP_given_between                       n_between= 1489 obs=0.804 exp=0.319 [0.264,0.382] p=0.0020
+main_set  chr2        share_of_all_junctions_between_genes       n_between= 1489 obs=1.000 exp=0.161 [0.143,0.179] p=0.0020
+CHR1 vs CHR2 main_set  between_genes_both_persistent              excess chr1=-0.318 chr2=-0.383 diff=+0.065 null[-0.095,+0.092] p=0.1628
+CHR1 vs CHR2 main_set  between_genes_persistent_plus_accessory    excess chr1=+0.113 chr2=+0.109 diff=+0.004 null[-0.051,+0.056] p=0.9031
+CHR1 vs CHR2 main_set  between_genes_both_accessory               excess chr1=+0.262 chr2=+0.297 diff=-0.035 null[-0.079,+0.076] p=0.3736
+CHR1 vs CHR2 main_set  between_genes_other_or_contig_edge         excess chr1=-0.057 chr2=-0.023 diff=-0.035 null[-0.047,+0.050] p=0.1638
+CHR1 vs CHR2 main_set  in_RGP_given_between                       excess chr1=+0.388 chr2=+0.485 diff=-0.097 null[-0.080,+0.075] p=0.0160
+CHR1 vs CHR2 main_set  share_of_all_junctions_between_genes       excess chr1=+0.887 chr2=+0.839 diff=+0.048 null[-0.025,+0.025] p=0.0010
+sens_set: 3769 IS on chromosome 1 or 2 -> 3769 unique insertion events (cluster_ANI99.9)
+sens_set  chromosomes between_genes_both_persistent              n_between= 3766 obs=0.232 exp=0.638 [0.595,0.678] p=0.0020
+sens_set  chromosomes between_genes_persistent_plus_accessory    n_between= 3766 obs=0.173 exp=0.090 [0.064,0.117] p=0.0020
+sens_set  chromosomes between_genes_both_accessory               n_between= 3766 obs=0.561 exp=0.208 [0.174,0.241] p=0.0020
+sens_set  chromosomes between_genes_other_or_contig_edge         n_between= 3766 obs=0.033 exp=0.064 [0.044,0.086] p=0.0040
+sens_set  chromosomes in_RGP_given_between                       n_between= 3766 obs=0.717 exp=0.220 [0.185,0.255] p=0.0020
+sens_set  chromosomes share_of_all_junctions_between_genes       n_between= 3766 obs=0.999 exp=0.134 [0.124,0.145] p=0.0020
+sens_set  chr1        between_genes_both_persistent              n_between= 2053 obs=0.301 exp=0.742 [0.685,0.800] p=0.0020
+sens_set  chr1        between_genes_persistent_plus_accessory    n_between= 2053 obs=0.138 exp=0.064 [0.035,0.094] p=0.0020
+sens_set  chr1        between_genes_both_accessory               n_between= 2053 obs=0.507 exp=0.093 [0.060,0.133] p=0.0020
+sens_set  chr1        between_genes_other_or_contig_edge         n_between= 2053 obs=0.054 exp=0.100 [0.061,0.142] p=0.0200
+sens_set  chr1        in_RGP_given_between                       n_between= 2053 obs=0.636 exp=0.103 [0.066,0.142] p=0.0020
+sens_set  chr1        share_of_all_junctions_between_genes       n_between= 2053 obs=0.999 exp=0.113 [0.099,0.126] p=0.0020
+sens_set  chr2        between_genes_both_persistent              n_between= 1713 obs=0.150 exp=0.553 [0.497,0.610] p=0.0020
+sens_set  chr2        between_genes_persistent_plus_accessory    n_between= 1713 obs=0.214 exp=0.111 [0.076,0.149] p=0.0020
+sens_set  chr2        between_genes_both_accessory               n_between= 1713 obs=0.627 exp=0.304 [0.251,0.357] p=0.0020
+sens_set  chr2        between_genes_other_or_contig_edge         n_between= 1713 obs=0.009 exp=0.032 [0.014,0.055] p=0.0120
+sens_set  chr2        in_RGP_given_between                       n_between= 1713 obs=0.813 exp=0.317 [0.263,0.373] p=0.0020
+sens_set  chr2        share_of_all_junctions_between_genes       n_between= 1713 obs=1.000 exp=0.161 [0.144,0.177] p=0.0020
+CHR1 vs CHR2 sens_set  between_genes_both_persistent              excess chr1=-0.441 chr2=-0.403 diff=-0.038 null[-0.080,+0.079] p=0.3417
+CHR1 vs CHR2 sens_set  between_genes_persistent_plus_accessory    excess chr1=+0.074 chr2=+0.103 diff=-0.029 null[-0.049,+0.046] p=0.2458
+CHR1 vs CHR2 sens_set  between_genes_both_accessory               excess chr1=+0.413 chr2=+0.323 diff=+0.090 null[-0.064,+0.063] p=0.0090
+CHR1 vs CHR2 sens_set  between_genes_other_or_contig_edge         excess chr1=-0.046 chr2=-0.023 diff=-0.023 null[-0.045,+0.043] p=0.3257
+CHR1 vs CHR2 sens_set  in_RGP_given_between                       excess chr1=+0.533 chr2=+0.496 diff=+0.037 null[-0.065,+0.063] p=0.2727
+CHR1 vs CHR2 sens_set  share_of_all_junctions_between_genes       excess chr1=+0.886 chr2=+0.839 diff=+0.047 null[-0.021,+0.022] p=0.0010
+wrote /mnt/e/Self Project/vibrio cholerae IS/junction_chronly_nospan_results.tsv and /mnt/e/Self Project/vibrio cholerae IS/junction_chr1_vs_chr2_nospan_results.tsv

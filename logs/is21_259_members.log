@@ -1,0 +1,9 @@
+PART 1: all members of cluster IS21_259 (duplicate genome left out)
+members: 201 | genomes: 178
+ISEScan types: {'p': 181, 'c': 20}
+IS families: {'IS21': 201}
+length bp: min 258, median 1871, max 4225
+members per genome: {1: 155, 2: 23} (copies: number of genomes)
+genome contig maps failing the length check: []
+genes inside each member (genes: number of members): {1: 178, 2: 3, 3: 20}
+products of genes inside members: {'Chromosomal replication initiator protein DnaA': 178, 'ATPase involved in DNA repair': 20, 'Transposase': 20, 'IS21-like element helper ATPase IstB': 19, 'hypothetical protein': 3, 'IS21-like element IS1326 family helper ATPase IstB': 2, 'ATP-binding protein': 1, 'IS21 family IS1326 transposase': 1}

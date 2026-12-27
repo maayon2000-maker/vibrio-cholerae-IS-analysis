@@ -1,0 +1,46 @@
+=== A. is_pangenome.tsv ===
+rows: 4469 | genomes: 182
+duplicate_genome values: {'no': 4450, 'yes': 19}
+genome(s) flagged duplicate: ['GCF_900205735.1']
+  IS rows in GCF_900205735.1 : 19
+
+=== B. Without the duplicate genome ===
+rows: 4450 | genomes: 181
+contig_rank {'chr1': 2543, 'chr2': 1812, 'other': 95}
+isescan_type {'c': 3304, 'p': 1146}
+main_set {'no': 1152, 'yes': 3298}
+sens_set {'no': 296, 'yes': 4154}
+large_element_gt5kb {'no': 4433, 'yes': 17}
+suspect_call_on_host_gene {'no': 4342, 'yes': 108}
+class {'inside_host_gene': 60, 'intergenic': 2589, 'partial_overlap_host_gene': 1801}
+
+=== C. Main set by contig_rank (without duplicate) ===
+{'chr1': 1666, 'chr2': 1556, 'other': 76}
+
+=== D. How main_set and sens_set relate to the flags (without duplicate) ===
+columns: isescan_type, suspect_call, large_gt5kb, main_set, sens_set, sens_extra_new_p -> count
+  ('c', 'no', 'no', 'yes', 'yes', 'no') -> 3298
+  ('p', 'no', 'no', 'no', 'yes', 'no') -> 856
+  ('p', 'yes', 'no', 'no', 'no', 'no') -> 105
+  ('p', 'no', 'no', 'no', 'no', 'no') -> 102
+  ('p', 'no', 'no', 'no', 'no', 'yes') -> 69
+  ('p', 'no', 'yes', 'no', 'no', 'no') -> 14
+  ('c', 'no', 'yes', 'no', 'no', 'no') -> 3
+  ('c', 'yes', 'no', 'no', 'no', 'no') -> 3
+
+=== E. is_interrupt.tsv ===
+rows: 4469 | ids not found in is_pangenome: 0
+rows belonging to the duplicate genome: 19
+status, all rows: {'no_spanning_hit': 4054, 'skipped_near_contig_end': 116, 'spanning_protein_hit': 299}
+status, without duplicate: {'no_spanning_hit': 4037, 'skipped_near_contig_end': 116, 'spanning_protein_hit': 297}
+status, duplicate genome only: {'no_spanning_hit': 17, 'spanning_protein_hit': 2}
+
+=== F. class by status (without duplicate) ===
+  ('inside_host_gene', 'no_spanning_hit') -> 12
+  ('inside_host_gene', 'skipped_near_contig_end') -> 48
+  ('intergenic', 'no_spanning_hit') -> 2546
+  ('intergenic', 'skipped_near_contig_end') -> 10
+  ('intergenic', 'spanning_protein_hit') -> 33
+  ('partial_overlap_host_gene', 'no_spanning_hit') -> 1479
+  ('partial_overlap_host_gene', 'skipped_near_contig_end') -> 58
+  ('partial_overlap_host_gene', 'spanning_protein_hit') -> 264

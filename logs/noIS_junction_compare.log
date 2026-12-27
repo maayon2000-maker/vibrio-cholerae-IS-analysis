@@ -1,0 +1,69 @@
+=== cluster_ANI99.9: original vs noIS (RGPs and partitions from the rerun; events and IS list unchanged) ===
+
+main_set, chromosomes 1+2 together   [n_btw, observed, expected, ratio]: original | noIS
+measure                                       n_btw    obs    exp  ratio |  n_btw    obs    exp  ratio
+in_RGP_given_between                           1450  0.543  0.230   2.36 |   1450  0.464  0.226   2.05
+between_genes_both_persistent                  1450  0.363  0.632   0.58 |   1450  0.362  0.630   0.57
+between_genes_persistent_plus_accessory        1450  0.170  0.089   1.90 |   1450  0.171  0.090   1.89
+between_genes_both_accessory                   1450  0.419  0.216   1.94 |   1450  0.419  0.216   1.94
+between_genes_other_or_contig_edge             1450  0.048  0.063   0.77 |   1450  0.048  0.063   0.77
+
+sens_set, chromosomes 1+2 together   [n_btw, observed, expected, ratio]: original | noIS
+measure                                       n_btw    obs    exp  ratio |  n_btw    obs    exp  ratio
+in_RGP_given_between                           1861  0.628  0.222   2.83 |   1861  0.561  0.219   2.57
+between_genes_both_persistent                  1861  0.289  0.639   0.45 |   1861  0.288  0.638   0.45
+between_genes_persistent_plus_accessory        1861  0.152  0.088   1.74 |   1861  0.153  0.089   1.73
+between_genes_both_accessory                   1861  0.495  0.208   2.38 |   1861  0.495  0.208   2.38
+between_genes_other_or_contig_edge             1861  0.063  0.065   0.97 |   1861  0.063  0.065   0.97
+
+chr1 vs chr2, in_RGP_given_between (excess = observed minus random mean; diff = excess chr1 minus excess chr2)
+  main_set  original  excess chr1=+0.286 chr2=+0.398 diff=-0.112 p=0.0420
+  main_set  noIS      excess chr1=+0.233 chr2=+0.294 diff=-0.061 p=0.2507
+  sens_set  original  excess chr1=+0.413 chr2=+0.442 diff=-0.029 p=0.5395
+  sens_set  noIS      excess chr1=+0.372 chr2=+0.352 diff=+0.019 p=0.6633
+=== cluster_ANI99.99: original vs noIS (RGPs and partitions from the rerun; events and IS list unchanged) ===
+
+main_set, chromosomes 1+2 together   [n_btw, observed, expected, ratio]: original | noIS
+measure                                       n_btw    obs    exp  ratio |  n_btw    obs    exp  ratio
+in_RGP_given_between                           1893  0.604  0.231   2.62 |   1893  0.523  0.228   2.29
+between_genes_both_persistent                  1893  0.323  0.629   0.51 |   1893  0.322  0.628   0.51
+between_genes_persistent_plus_accessory        1893  0.181  0.092   1.98 |   1893  0.182  0.093   1.96
+between_genes_both_accessory                   1893  0.458  0.217   2.11 |   1893  0.458  0.217   2.11
+between_genes_other_or_contig_edge             1893  0.038  0.062   0.61 |   1893  0.038  0.062   0.61
+
+sens_set, chromosomes 1+2 together   [n_btw, observed, expected, ratio]: original | noIS
+measure                                       n_btw    obs    exp  ratio |  n_btw    obs    exp  ratio
+in_RGP_given_between                           2409  0.675  0.219   3.09 |   2409  0.608  0.216   2.81
+between_genes_both_persistent                  2409  0.258  0.641   0.40 |   2409  0.257  0.640   0.40
+between_genes_persistent_plus_accessory        2409  0.159  0.088   1.79 |   2409  0.159  0.090   1.77
+between_genes_both_accessory                   2409  0.533  0.206   2.59 |   2409  0.533  0.206   2.59
+between_genes_other_or_contig_edge             2409  0.050  0.064   0.77 |   2409  0.050  0.064   0.77
+
+chr1 vs chr2, in_RGP_given_between (excess = observed minus random mean; diff = excess chr1 minus excess chr2)
+  main_set  original  excess chr1=+0.345 chr2=+0.448 diff=-0.103 p=0.0340
+  main_set  noIS      excess chr1=+0.296 chr2=+0.337 diff=-0.041 p=0.3846
+  sens_set  original  excess chr1=+0.479 chr2=+0.469 diff=+0.009 p=0.8132
+  sens_set  noIS      excess chr1=+0.441 chr2=+0.371 diff=+0.070 p=0.1169
+=== nospan: original vs noIS (RGPs and partitions from the rerun; events and IS list unchanged) ===
+
+main_set, chromosomes 1+2 together   [n_btw, observed, expected, ratio]: original | noIS
+measure                                       n_btw    obs    exp  ratio |  n_btw    obs    exp  ratio
+in_RGP_given_between                           2836  0.661  0.236   2.80 |   2836  0.579  0.234   2.47
+between_genes_both_persistent                  2836  0.286  0.623   0.46 |   2836  0.286  0.622   0.46
+between_genes_persistent_plus_accessory        2836  0.196  0.093   2.11 |   2836  0.196  0.094   2.08
+between_genes_both_accessory                   2836  0.492  0.224   2.20 |   2836  0.492  0.224   2.20
+between_genes_other_or_contig_edge             2836  0.026  0.060   0.43 |   2836  0.026  0.060   0.43
+
+sens_set, chromosomes 1+2 together   [n_btw, observed, expected, ratio]: original | noIS
+measure                                       n_btw    obs    exp  ratio |  n_btw    obs    exp  ratio
+in_RGP_given_between                           3642  0.724  0.223   3.25 |   3642  0.656  0.221   2.97
+between_genes_both_persistent                  3642  0.227  0.636   0.36 |   3642  0.227  0.635   0.36
+between_genes_persistent_plus_accessory        3642  0.169  0.090   1.88 |   3642  0.170  0.091   1.86
+between_genes_both_accessory                   3642  0.569  0.211   2.70 |   3642  0.569  0.211   2.70
+between_genes_other_or_contig_edge             3642  0.034  0.063   0.54 |   3642  0.034  0.063   0.54
+
+chr1 vs chr2, in_RGP_given_between (excess = observed minus random mean; diff = excess chr1 minus excess chr2)
+  main_set  original  excess chr1=+0.396 chr2=+0.483 diff=-0.087 p=0.0370
+  main_set  noIS      excess chr1=+0.349 chr2=+0.372 diff=-0.024 p=0.5395
+  sens_set  original  excess chr1=+0.544 chr2=+0.497 diff=+0.047 p=0.1608
+  sens_set  noIS      excess chr1=+0.511 chr2=+0.395 diff=+0.116 p=0.0020

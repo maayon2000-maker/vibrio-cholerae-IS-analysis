@@ -1,0 +1,32 @@
+=== A. spanning_families.tsv as it is ===
+rows: 299 | distinct gene families: 122
+hit genes that map to more than one family (should be 0): 0
+
+=== B. Without the duplicate genome ===
+spanning hits: 297 | with no family found: 0 | genomes missing from the ANI table: 0
+distinct gene families: 122
+
+=== C. 15 most interrupted gene families ===
+n_IS | n_genomes | ANI99.9 groups | ANI99.99 groups | partition | family | product
+  86 | 84 | 7 | 30 | cloud | ONMPKI_03602 | Tape measure protein N-terminal domain-containing protein
+  25 | 25 | 1 | 10 | shell | CBEDGM_00959 | hypothetical protein
+  15 | 15 | 4 | 9 | shell | HJEPDM_02836 | chloramphenicol/florfenicol efflux MFS transporter FloR
+  6 | 6 | 1 | 1 | shell | ACMILJ_00185 | Tyr recombinase domain-containing protein
+  6 | 6 | 1 | 2 | cloud | EDMJLD_03504 | hypothetical protein
+  6 | 6 | 2 | 3 | shell | KFHJOG_02653 | Transferase
+  5 | 5 | 4 | 5 | shell | ACMILJ_00506 | hypothetical protein
+  5 | 5 | 1 | 1 | shell | ENINKD_01103 | Type I restriction modification DNA specificity domain-containing prot
+  4 | 3 | 2 | 3 | shell | FHBCLA_02546 | IS4 family ISVa18 transposase
+  4 | 4 | 4 | 4 | shell | GHIEKK_01595 | Transposase
+  4 | 4 | 4 | 4 | persistent | MBIAPD_00781 | histidine kinase
+  3 | 3 | 2 | 3 | shell | HBCFGM_02307 | Inovirus Gp2 family protein
+  2 | 2 | 1 | 2 | persistent | ACMILJ_00037 | Sporulation control protein Spo0M
+  2 | 2 | 2 | 2 | persistent | ACMILJ_01324 | Lipoprotein
+  2 | 2 | 2 | 2 | persistent | ACMILJ_01637 | HAD superfamily hydrolase
+most ANI99.9 groups reached by any family: 7
+most ANI99.99 groups reached by any family: 30
+of these 15, product is 'hypothetical protein': 3
+
+=== D. Tape measure and FloR families ===
+  86 IS | 84 genomes | 7 ANI99.9 groups | 30 ANI99.99 groups | cloud | ONMPKI_03602 | Tape measure protein N-terminal domain-containing protein
+  15 IS | 15 genomes | 4 ANI99.9 groups | 9 ANI99.99 groups | shell | HJEPDM_02836 | chloramphenicol/florfenicol efflux MFS transporter FloR

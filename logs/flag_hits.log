@@ -1,0 +1,21 @@
+IS with a spanning protein hit (duplicate genome GCF_900205735.1 left out): 297
+hit families: 122; not found in ppanggolin_out/gene_families.tsv: 122; hit genes not found in a GFF3: 133
+
+IS hits by sign of an IS-related hit protein:
+  4 none of these signs                                 297  (100.0%)
+
+Families hit by 3 or more IS (n IS | n genomes | members | members inside IS call | members annotated transposase | partition | top products):
+ONMPKI_03602 | 86 | 84 | 0 | 0 | 0 | cloud | 
+CBEDGM_00959 | 25 | 25 | 0 | 0 | 0 | shell | 
+HJEPDM_02836 | 15 | 15 | 0 | 0 | 0 | shell | 
+KFHJOG_02653 | 6 | 6 | 0 | 0 | 0 | shell | 
+EDMJLD_03504 | 6 | 6 | 0 | 0 | 0 | cloud | 
+ACMILJ_00185 | 6 | 6 | 0 | 0 | 0 | shell | 
+ENINKD_01103 | 5 | 5 | 0 | 0 | 0 | shell | 
+ACMILJ_00506 | 5 | 5 | 0 | 0 | 0 | shell | 
+GHIEKK_01595 | 4 | 4 | 0 | 0 | 0 | shell | 
+FHBCLA_02546 | 4 | 3 | 0 | 0 | 0 | shell | 
+MBIAPD_00781 | 4 | 4 | 0 | 0 | 0 | persistent | 
+HBCFGM_02307 | 3 | 3 | 0 | 0 | 0 | shell | 
+
+wrote ./interrupt_flags.tsv

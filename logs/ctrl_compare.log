@@ -1,0 +1,19 @@
+contig lengths taken from: {'##sequence-region': 408}
+old RGP file: /mnt/e/Self Project/vibrio cholerae IS/ppanggolin_out_unique/regions_of_genomic_plasticity.tsv
+new RGP file: /mnt/e/Self Project/vibrio cholerae IS/ppanggolin_out_unique_ctrl/regions_of_genomic_plasticity.tsv
+RGPs crossing a contig start (wrap-around): {'old': 22, 'new': 22}
+RGPs: old 4168, new 4168
+all contigs together: 744,262,971 bp
+RGP bases: old 96,471,109 bp (12.96% of all bases), new 96,471,109 bp (12.96%), change +0.00%
+Comparison on bases left after masking the removed IS genes:
+  old RGP bases 96,471,109 bp; new RGP bases 96,471,109 bp
+  share of old RGP bases still in an RGP in the new run: 100.00%
+  share of new RGP bases that were already RGP in the old run: 100.00%
+Removed IS-named genes (position = gene midpoint):
+  removed genes: 0
+  in old RGP: 0
+  in new RGP: 0
+  in old RGP and still in new RGP: 0
+  in old RGP but NOT in new RGP: 0
+  not in old RGP but in new RGP: 0
+saved: /mnt/e/Self Project/vibrio cholerae IS/ctrl_rgp_comparison.tsv
