@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below."
+title: "Scripts and tables for insertion sequence analysis of 181 complete Vibrio cholerae genomes"
+authors:
+  - family-names: Ayon
+    given-names: Mohammad Motahar Hossain
+    orcid: "https://orcid.org/0009-0004-3115-7104"
+    affiliation: "BRAC University"
+  - family-names: Siddiqee
+    given-names: Mahbubul Hasan
+    orcid: "https://orcid.org/0000-0001-7462-6477"
+    affiliation: "BRAC University"
+  - family-names: Bhattacharjee
+    given-names: Rupayan Parash
+    affiliation: "BRAC University"
+version: 1.0.0
+date-released: 2026-12-27
+repository-code: "https://github.com/maayon2000-maker/vibrio-cholerae-IS-analysis"
+keywords:
+  - insertion sequences
+  - Vibrio cholerae
+  - pangenome
+  - comparative genomics
