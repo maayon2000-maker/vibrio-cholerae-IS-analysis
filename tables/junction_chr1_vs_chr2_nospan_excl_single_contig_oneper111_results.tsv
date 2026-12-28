@@ -1,0 +1,13 @@
+set	measure	n_between_chr1	n_between_chr2	obs_chr1	exp_chr1	obs_chr2	exp_chr2	excess_chr1	excess_chr2	diff_of_excess	null_2.5%	null_97.5%	p_two_sided
+main_set	between_genes_both_persistent	769	627	0.5007	0.7436	0.2233	0.5395	-0.2430	-0.3162	0.0733	-0.1252	0.1079	0.2985
+main_set	between_genes_persistent_plus_accessory	769	627	0.1586	0.0664	0.1850	0.1069	0.0922	0.0781	0.0141	-0.0858	0.0789	0.7164
+main_set	between_genes_both_accessory	769	627	0.2731	0.0914	0.5789	0.3221	0.1816	0.2569	-0.0752	-0.1055	0.0985	0.2040
+main_set	between_genes_other_or_contig_edge	769	627	0.0676	0.0985	0.0128	0.0315	-0.0309	-0.0188	-0.0121	-0.0704	0.0776	0.7662
+main_set	in_RGP_given_between	769	627	0.3732	0.0997	0.7368	0.3396	0.2735	0.3973	-0.1238	-0.1070	0.1053	0.0249
+main_set	share_of_all_junctions_between_genes	769	627	1.0000	0.1146	1.0000	0.1647	0.8854	0.8353	0.0501	-0.0355	0.0313	0.0149
+sens_set	between_genes_both_persistent	973	814	0.4049	0.7417	0.1769	0.5441	-0.3368	-0.3672	0.0304	-0.1067	0.1290	0.5920
+sens_set	between_genes_persistent_plus_accessory	973	814	0.1336	0.0652	0.1806	0.1044	0.0684	0.0762	-0.0078	-0.0811	0.0741	0.8159
+sens_set	between_genes_both_accessory	973	814	0.3957	0.0915	0.6327	0.3193	0.3041	0.3134	-0.0092	-0.0825	0.0919	0.8408
+sens_set	between_genes_other_or_contig_edge	973	814	0.0658	0.1016	0.0098	0.0322	-0.0358	-0.0224	-0.0134	-0.0663	0.0730	0.6816
+sens_set	in_RGP_given_between	973	814	0.4892	0.0979	0.7764	0.3357	0.3913	0.4407	-0.0494	-0.0857	0.0968	0.2637
+sens_set	share_of_all_junctions_between_genes	973	814	0.9990	0.1127	1.0000	0.1616	0.8863	0.8384	0.0479	-0.0302	0.0302	0.0050

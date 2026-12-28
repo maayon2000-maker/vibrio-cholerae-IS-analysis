@@ -1,0 +1,14 @@
+metric	value
+rgps_old	4168
+rgps_new	4133
+rgp_bp_old	220061159853
+rgp_bp_new	210061775273
+old_bp_masked	220059009164
+new_bp_masked	210059882640
+old_bp_kept	210059834346
+removed genes	5088
+in old RGP	3063
+in new RGP	2717
+in old RGP and still in new RGP	2717
+in old RGP but NOT in new RGP	346
+not in old RGP but in new RGP	0
