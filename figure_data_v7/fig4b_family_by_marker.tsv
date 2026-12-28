@@ -1,0 +1,45 @@
+mk	fam	n	total	share
+CTX phage	IS200/IS605	1	108	0.009259259259259259
+CTX phage	IS256	20	108	0.18518518518518517
+CTX phage	IS3	86	108	0.7962962962962963
+CTX phage	Other families	1	108	0.009259259259259259
+LPS / O-antigen / capsule	IS200/IS605	3	160	0.01875
+LPS / O-antigen / capsule	IS3	17	160	0.10625
+LPS / O-antigen / capsule	IS4	16	160	0.1
+LPS / O-antigen / capsule	IS5	5	160	0.03125
+LPS / O-antigen / capsule	ISAS1	116	160	0.725
+LPS / O-antigen / capsule	Other families	3	160	0.01875
+TCP / VPI-1 type	IS200/IS605	1	23	0.043478260869565216
+TCP / VPI-1 type	IS256	1	23	0.043478260869565216
+TCP / VPI-1 type	IS481	3	23	0.13043478260869565
+TCP / VPI-1 type	IS5	14	23	0.6086956521739131
+TCP / VPI-1 type	Other families	4	23	0.17391304347826086
+integron integrase	IS3	6	57	0.10526315789473684
+integron integrase	IS4	3	57	0.05263157894736842
+integron integrase	IS5	1	57	0.017543859649122806
+integron integrase	ISAS1	1	57	0.017543859649122806
+integron integrase	Other families	46	57	0.8070175438596491
+none	IS200/IS605	136	906	0.15011037527593818
+none	IS256	38	906	0.04194260485651214
+none	IS3	278	906	0.3068432671081678
+none	IS4	75	906	0.08278145695364239
+none	IS481	50	906	0.05518763796909492
+none	IS5	176	906	0.19426048565121412
+none	ISAS1	10	906	0.011037527593818985
+none	Other families	143	906	0.15783664459161148
+sialic acid genes	IS200/IS605	14	200	0.07
+sialic acid genes	IS256	5	200	0.025
+sialic acid genes	IS3	86	200	0.43
+sialic acid genes	IS4	8	200	0.04
+sialic acid genes	IS481	59	200	0.295
+sialic acid genes	IS5	11	200	0.055
+sialic acid genes	ISAS1	16	200	0.08
+sialic acid genes	Other families	1	200	0.005
+toxin-antitoxin rich (5 or more genes)	IS200/IS605	120	715	0.16783216783216784
+toxin-antitoxin rich (5 or more genes)	IS256	16	715	0.022377622377622378
+toxin-antitoxin rich (5 or more genes)	IS3	265	715	0.3706293706293706
+toxin-antitoxin rich (5 or more genes)	IS4	5	715	0.006993006993006993
+toxin-antitoxin rich (5 or more genes)	IS481	30	715	0.04195804195804196
+toxin-antitoxin rich (5 or more genes)	IS5	151	715	0.2111888111888112
+toxin-antitoxin rich (5 or more genes)	ISAS1	11	715	0.015384615384615385
+toxin-antitoxin rich (5 or more genes)	Other families	117	715	0.16363636363636364

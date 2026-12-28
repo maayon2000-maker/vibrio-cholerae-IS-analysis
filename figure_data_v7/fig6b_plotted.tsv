@@ -1,0 +1,73 @@
+lab	partition	measure	value	txt
+Tape measure protein N-terminal domai...
+ONMPKI_03602	cloud	Interrupting IS copies
+(genomes in brackets)	86	86 (84)
+hypothetical protein
+CBEDGM_00959	shell	Interrupting IS copies
+(genomes in brackets)	25	25 (25)
+chloramphenicol/florfenicol efflux MF...
+HJEPDM_02836	shell	Interrupting IS copies
+(genomes in brackets)	15	15 (15)
+Transferase
+KFHJOG_02653	shell	Interrupting IS copies
+(genomes in brackets)	6	6 (6)
+Tyr recombinase domain-containing pro...
+ACMILJ_00185	shell	Interrupting IS copies
+(genomes in brackets)	6	6 (6)
+hypothetical protein
+EDMJLD_03504	cloud	Interrupting IS copies
+(genomes in brackets)	6	6 (6)
+hypothetical protein
+ACMILJ_00506	shell	Interrupting IS copies
+(genomes in brackets)	5	5 (5)
+Type I restriction modification DNA s...
+ENINKD_01103	shell	Interrupting IS copies
+(genomes in brackets)	5	5 (5)
+hypothetical protein
+GHIEKK_01595	shell	Interrupting IS copies
+(genomes in brackets)	4	4 (4)
+histidine kinase
+MBIAPD_00781	persistent	Interrupting IS copies
+(genomes in brackets)	4	4 (4)
+hypothetical protein
+FHBCLA_02546	shell	Interrupting IS copies
+(genomes in brackets)	4	4 (3)
+Inovirus Gp2 family protein
+HBCFGM_02307	shell	Interrupting IS copies
+(genomes in brackets)	3	3 (3)
+Tape measure protein N-terminal domai...
+ONMPKI_03602	cloud	99.9% ANI groups (of 76)
+with an interrupted copy	7	7
+hypothetical protein
+CBEDGM_00959	shell	99.9% ANI groups (of 76)
+with an interrupted copy	1	1
+chloramphenicol/florfenicol efflux MF...
+HJEPDM_02836	shell	99.9% ANI groups (of 76)
+with an interrupted copy	4	4
+Transferase
+KFHJOG_02653	shell	99.9% ANI groups (of 76)
+with an interrupted copy	2	2
+Tyr recombinase domain-containing pro...
+ACMILJ_00185	shell	99.9% ANI groups (of 76)
+with an interrupted copy	1	1
+hypothetical protein
+EDMJLD_03504	cloud	99.9% ANI groups (of 76)
+with an interrupted copy	1	1
+hypothetical protein
+ACMILJ_00506	shell	99.9% ANI groups (of 76)
+with an interrupted copy	4	4
+Type I restriction modification DNA s...
+ENINKD_01103	shell	99.9% ANI groups (of 76)
+with an interrupted copy	1	1
+hypothetical protein
+GHIEKK_01595	shell	99.9% ANI groups (of 76)
+with an interrupted copy	4	4
+histidine kinase
+MBIAPD_00781	persistent	99.9% ANI groups (of 76)
+with an interrupted copy	4	4
+hypothetical protein
+FHBCLA_02546	shell	99.9% ANI groups (of 76)
+with an interrupted copy	2	2
+Inovirus Gp2 family protein
+HBCFGM_02307	shell	99.9% ANI groups (of 76)
+with an interrupted copy	2	2

@@ -1,0 +1,19 @@
+contig_rank	status	n	total	share	row
+chr1	edge	153	1666	0.09183673469387756	Chromosome 1
+(1,666 IS)
+chr1	inside	753	1666	0.4519807923169268	Chromosome 1
+(1,666 IS)
+chr1	outside	760	1666	0.4561824729891957	Chromosome 1
+(1,666 IS)
+chr2	edge	279	1556	0.17930591259640102	Chromosome 2
+(1,556 IS)
+chr2	inside	976	1556	0.6272493573264781	Chromosome 2
+(1,556 IS)
+chr2	outside	301	1556	0.19344473007712082	Chromosome 2
+(1,556 IS)
+other	edge	1	76	0.013157894736842105	Other contigs
+(76 IS)
+other	inside	74	76	0.9736842105263158	Other contigs
+(76 IS)
+other	outside	1	76	0.013157894736842105	Other contigs
+(76 IS)

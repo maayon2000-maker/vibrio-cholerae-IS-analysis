@@ -1,0 +1,82 @@
+lab	partition	measure	value	txt
+Tape measure protein N-terminal domai...
+ONMPKI_03602	cloud	IS copies
+(genomes)	86	86 (84)
+chloramphenicol/florfenicol efflux MF...
+HJEPDM_02836	shell	IS copies
+(genomes)	15	15 (15)
+Transferase
+KFHJOG_02653	shell	IS copies
+(genomes)	6	6 (6)
+Tyr recombinase domain-containing pro...
+ACMILJ_00185	shell	IS copies
+(genomes)	6	6 (6)
+hypothetical protein
+EDMJLD_03504	cloud	IS copies
+(genomes)	6	6 (6)
+hypothetical protein
+ACMILJ_00506	shell	IS copies
+(genomes)	5	5 (5)
+Type I restriction modification DNA s...
+ENINKD_01103	shell	IS copies
+(genomes)	5	5 (5)
+histidine kinase
+MBIAPD_00781	persistent	IS copies
+(genomes)	4	4 (4)
+Inovirus Gp2 family protein
+HBCFGM_02307	shell	IS copies
+(genomes)	3	3 (3)
+Tape measure protein N-terminal domai...
+ONMPKI_03602	cloud	99.9% ANI groups
+(of 76)	7	7
+chloramphenicol/florfenicol efflux MF...
+HJEPDM_02836	shell	99.9% ANI groups
+(of 76)	4	4
+Transferase
+KFHJOG_02653	shell	99.9% ANI groups
+(of 76)	2	2
+Tyr recombinase domain-containing pro...
+ACMILJ_00185	shell	99.9% ANI groups
+(of 76)	1	1
+hypothetical protein
+EDMJLD_03504	cloud	99.9% ANI groups
+(of 76)	1	1
+hypothetical protein
+ACMILJ_00506	shell	99.9% ANI groups
+(of 76)	4	4
+Type I restriction modification DNA s...
+ENINKD_01103	shell	99.9% ANI groups
+(of 76)	1	1
+histidine kinase
+MBIAPD_00781	persistent	99.9% ANI groups
+(of 76)	4	4
+Inovirus Gp2 family protein
+HBCFGM_02307	shell	99.9% ANI groups
+(of 76)	2	2
+Tape measure protein N-terminal domai...
+ONMPKI_03602	cloud	99.99% ANI groups
+(of 112)	30	30
+chloramphenicol/florfenicol efflux MF...
+HJEPDM_02836	shell	99.99% ANI groups
+(of 112)	9	9
+Transferase
+KFHJOG_02653	shell	99.99% ANI groups
+(of 112)	3	3
+Tyr recombinase domain-containing pro...
+ACMILJ_00185	shell	99.99% ANI groups
+(of 112)	1	1
+hypothetical protein
+EDMJLD_03504	cloud	99.99% ANI groups
+(of 112)	2	2
+hypothetical protein
+ACMILJ_00506	shell	99.99% ANI groups
+(of 112)	5	5
+Type I restriction modification DNA s...
+ENINKD_01103	shell	99.99% ANI groups
+(of 112)	1	1
+histidine kinase
+MBIAPD_00781	persistent	99.99% ANI groups
+(of 112)	4	4
+Inovirus Gp2 family protein
+HBCFGM_02307	shell	99.99% ANI groups
+(of 112)	3	3

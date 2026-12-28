@@ -1,0 +1,123 @@
+gene_family	partition	product	n_IS	n_IS_genomes	n_ANI99.9_groups	n_ANI99.99_groups	n_IS_family_x_ANI99.9_events
+ONMPKI_03602	cloud	Tape measure protein N-terminal domain-containing protein	86	84	7	30	7
+CBEDGM_00959	shell	hypothetical protein	25	25	1	10	1
+HJEPDM_02836	shell	chloramphenicol/florfenicol efflux MFS transporter FloR	15	15	4	9	4
+KFHJOG_02653	shell	Transferase	6	6	2	3	2
+ACMILJ_00185	shell	Tyr recombinase domain-containing protein	6	6	1	1	1
+EDMJLD_03504	cloud	hypothetical protein	6	6	1	2	1
+ACMILJ_00506	shell	hypothetical protein	5	5	4	5	4
+ENINKD_01103	shell	Type I restriction modification DNA specificity domain-containing protein	5	5	1	1	1
+GHIEKK_01595	shell	hypothetical protein	4	4	4	4	4
+MBIAPD_00781	persistent	histidine kinase	4	4	4	4	4
+FHBCLA_02546	shell	hypothetical protein	4	3	2	3	2
+HBCFGM_02307	shell	Inovirus Gp2 family protein	3	3	2	3	2
+ACMILJ_01324	persistent	Lipoprotein	2	2	2	2	2
+ACMILJ_01637	persistent	HAD superfamily hydrolase	2	2	2	2	2
+CDEDKK_03677	cloud	Histidine kinase	2	2	2	2	2
+COCKKK_01328	cloud	GmrSD restriction endonucleases N-terminal domain-containing protein	2	2	2	2	2
+DOKOHI_03209	shell	DUF3800 domain-containing protein	2	2	2	2	2
+FCKPNE_01977	persistent	Fe3+-citrate ABC transporter substrate-binding protein	2	2	2	2	2
+KKBIHK_03124	cloud	hypothetical protein	2	2	2	2	2
+OELBFB_01252	shell	hypothetical protein	2	2	2	2	2
+OJBPOH_02075	cloud	Chitin synthase	2	2	2	2	2
+ONMPKI_03463	cloud	5'-nucleotidase	2	2	2	2	2
+OPKHPI_03219	persistent	histidine kinase	2	2	2	2	2
+ACMILJ_00037	persistent	Sporulation control protein Spo0M	2	2	1	2	1
+ACMILJ_01913	persistent	CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase	2	2	1	1	1
+AHDIEP_03382	cloud	hypothetical protein	2	2	1	1	1
+DIEJML_03026	cloud	hypothetical protein	2	2	1	1	1
+HDGNIM_02942	cloud	DUF4760 domain-containing protein	2	1	1	1	1
+OELBFB_02043	shell	DUF2628 domain-containing protein	2	2	1	1	1
+PGKMJH_02672	shell	cyclic AMP-GMP synthase	2	1	1	1	1
+ACMILJ_00198	shell	ATP-binding cassette domain-containing protein	1	1	1	1	1
+ACMILJ_00254	shell	Integrase catalytic domain-containing protein	1	1	1	1	1
+ACMILJ_00260	persistent	Metallo-beta-lactamase family protein	1	1	1	1	1
+ACMILJ_00526	shell	AraC family transcriptional regulator	1	1	1	1	1
+ACMILJ_00694	persistent	Sodium-dependent phosphate transporte	1	1	1	1	1
+ACMILJ_00893	persistent	DUF3549 domain-containing protein	1	1	1	1	1
+ACMILJ_00909	persistent	Tetratricopeptide repeat-containing protein	1	1	1	1	1
+ACMILJ_00991	persistent	hypothetical protein	1	1	1	1	1
+ACMILJ_01048	persistent	RNA polymerase sigma factor	1	1	1	1	1
+ACMILJ_01346	persistent	diguanylate cyclase	1	1	1	1	1
+ACMILJ_01441	shell	Replication initiation factor family protein	1	1	1	1	1
+ACMILJ_01589	persistent	diguanylate cyclase	1	1	1	1	1
+ACMILJ_01643	persistent	two-component system response regulator VieA	1	1	1	1	1
+ACMILJ_01742	shell	Integrase	1	1	1	1	1
+ACMILJ_01749	shell	type I site-specific deoxyribonuclease	1	1	1	1	1
+ACMILJ_01769	shell	MPN domain-containing protein	1	1	1	1	1
+ACMILJ_01796	persistent	NYN domain-containing protein	1	1	1	1	1
+ACMILJ_01812	persistent	hybrid sensor histidine kinase/response regulator CqsR	1	1	1	1	1
+ACMILJ_01926	persistent	PvcA protein	1	1	1	1	1
+ACMILJ_02054	persistent	Signal transduction histidine kinase	1	1	1	1	1
+ACMILJ_02358	shell	Retron Vc95 putative ATPase	1	1	1	1	1
+ACMILJ_02880	persistent	glycerophosphodiester phosphodiesterase	1	1	1	1	1
+ACMILJ_02892	persistent	Ferredoxin--NAD(P)(+) reductase (Naphthalene dioxygenase ferredoxin-specific)	1	1	1	1	1
+ACMILJ_02943	persistent	C4-dicarboxylate transporter	1	1	1	1	1
+ACMILJ_02954	persistent	cytolysin VCC	1	1	1	1	1
+ACMILJ_03037	shell	HNH endonuclease	1	1	1	1	1
+ACMILJ_03058	shell	VOC domain-containing protein	1	1	1	1	1
+ACMILJ_03092	shell	N-acetyltransferase domain-containing protein	1	1	1	1	1
+ACMILJ_03173	shell	putative pyrophosphatase	1	1	1	1	1
+ACMILJ_03178	shell	Carboxylesterase NlhH	1	1	1	1	1
+ACMILJ_03195	persistent	Nucleotide pyrophosphatase	1	1	1	1	1
+ACMILJ_03259	shell	hypothetical protein	1	1	1	1	1
+ACMILJ_03374	persistent	diguanylate cyclase	1	1	1	1	1
+ACMILJ_03403	shell	hypothetical protein	1	1	1	1	1
+ACMILJ_03529	shell	Sensory box protein	1	1	1	1	1
+ACMILJ_03670	persistent	Nucleoside transporter/FeoB GTPase Gate domain-containing protein	1	1	1	1	1
+ALHFHF_03953	cloud	Macrolide 2'-phosphotransferase I repressor A, erythromycin resistance repressor protein	1	1	1	1	1
+APJNOB_00987	persistent	diguanylate cyclase	1	1	1	1	1
+APJNOB_01171	persistent	RND efflux pump membrane fusion protein barrel-sandwich domain-containing protein	1	1	1	1	1
+APJNOB_02346	cloud	hypothetical protein	1	1	1	1	1
+APJNOB_03663	shell	PD-(D/E)XK nuclease superfamily protein	1	1	1	1	1
+BCCJFD_00308	shell	Ribonuclease R	1	1	1	1	1
+CDEDKK_03676	cloud	Response receiver domain-containing protein	1	1	1	1	1
+DGODPI_03844	shell	ANT(3'')-Ia family aminoglycoside nucleotidyltransferase AadA2	1	1	1	1	1
+DIEJML_03132	cloud	hypothetical protein	1	1	1	1	1
+DOFEPA_01478	shell	DUF4123 domain-containing protein	1	1	1	1	1
+DOFEPA_03013	cloud	CD-NTase-associated protein 12/Pycsar effector protein TIR domain-containing protein	1	1	1	1	1
+EGNDKM_00965	shell	ATP-dependent endonuclease	1	1	1	1	1
+ENOGFL_00084	cloud	hypothetical protein	1	1	1	1	1
+ENOGFL_02656	cloud	MarR family protein	1	1	1	1	1
+FHBCLA_03034	cloud	hypothetical protein	1	1	1	1	1
+FJLLDK_02029	shell	GH26 domain-containing protein	1	1	1	1	1
+FJLLDK_03385	persistent	TonB-dependent receptor	1	1	1	1	1
+FMBGHD_00112	shell	Nucleotidyl transferase AbiEii toxin, Type IV TA system	1	1	1	1	1
+FPNANL_03358	persistent	Cyclic di-GMP phosphodiesterase response regulator RpfG	1	1	1	1	1
+GGOPMA_00529	shell	Integrase catalytic domain-containing protein	1	1	1	1	1
+GHIEKK_01038	shell	hypothetical protein	1	1	1	1	1
+GHIEKK_01577	shell	Lysozyme inhibitor LprI-like N-terminal domain-containing protein	1	1	1	1	1
+GHIEKK_01581	shell	hypothetical protein	1	1	1	1	1
+GHIEKK_02504	cloud	HEPN domain-containing protein	1	1	1	1	1
+GHIEKK_02520	shell	Acetyltransferase	1	1	1	1	1
+GHIEKK_02722	shell	Two component signal transduction system controlling the osmosenstive K+ channel response regulator KdpE	1	1	1	1	1
+GJEEAM_03345	shell	O-methyltransferase	1	1	1	1	1
+HANNCC_02908	persistent	hypothetical protein	1	1	1	1	1
+HBCFGM_02997	cloud	hypothetical protein	1	1	1	1	1
+HCKFBP_01413	shell	Zona occludens toxin N-terminal domain-containing protein	1	1	1	1	1
+HDGNIM_01954	cloud	hypothetical protein	1	1	1	1	1
+HHKGCF_02199	shell	Integrase catalytic domain-containing protein	1	1	1	1	1
+HHKGCF_03166	cloud	hypothetical protein	1	1	1	1	1
+HLLHOD_00299	persistent	LysM domain-containing protein	1	1	1	1	1
+IGAMEM_01517	shell	H repeat-associated protein	1	1	1	1	1
+IGAMEM_02696	shell	Lipoprotein	1	1	1	1	1
+JAPPPA_03118	cloud	DUF4238 domain-containing protein	1	1	1	1	1
+KFGCBL_01956	cloud	hypothetical protein	1	1	1	1	1
+KHLKAM_03653	cloud	hypothetical protein	1	1	1	1	1
+KKBIHK_01085	shell	hypothetical protein	1	1	1	1	1
+KKBIHK_03514	persistent	Outer membrane protein W	1	1	1	1	1
+KKILEG_03154	cloud	Toxin VasX N-terminal region domain-containing protein	1	1	1	1	1
+LJAODJ_03703	cloud	hypothetical protein	1	1	1	1	1
+MBIAPD_03109	cloud	hypothetical protein	1	1	1	1	1
+NCMIKK_03157	cloud	NACHT-associated inactive Restriction Endonuclease 2 domain-containing protein	1	1	1	1	1
+NCMJGF_03852	cloud	Resolvase/invertase-type recombinase catalytic domain-containing protein	1	1	1	1	1
+OELBFB_02050	shell	hypothetical protein	1	1	1	1	1
+OELBFB_02647	shell	UDP-N-acetyl-alpha-D-glucosamine C6 dehydratase	1	1	1	1	1
+OGKCHC_03255	cloud	hypothetical protein	1	1	1	1	1
+PFALCG_00056	cloud	Sigma-70, region 4	1	1	1	1	1
+PGKMJH_02668	cloud	Integrase	1	1	1	1	1
+PIHCOJ_03529	shell	Vat family streptogramin A O-acetyltransferase	1	1	1	1	1
+PIHCOJ_03639	cloud	hypothetical protein	1	1	1	1	1
+PJCKGG_02604	cloud	Integrase catalytic domain-containing protein	1	1	1	1	1
+PLOFEC_02005	shell	NERD domain-containing protein	1	1	1	1	1
+PLOFEC_02883	shell	Maltoporin	1	1	1	1	1

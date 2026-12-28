@@ -1,0 +1,89 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    DESKTOP-JNHGOB4 (AVX2, FMA3, 11 GB RAM)
+Command: iqtree3 -s core_msa/core_genome_alignment.aln -m GTR+G -fast -T 8 --prefix core_tree/core
+Seed:    286677 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Dec 28 05:03:42 2026
+Kernel:  AVX+FMA - 8 threads (12 CPU cores detected)
+
+Reading alignment file core_msa/core_genome_alignment.aln ... Fasta format detected
+Reading fasta file: done in 7.76285 secs using 53.72% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 3.71596 secs using 95.11% CPU
+Alignment has 181 sequences with 2567202 columns, 199150 distinct patterns
+240190 parsimony-informative, 87028 singleton sites, 2239984 constant sites
+Analyzing sequences: done in 0.065968 secs using 789.9% CPU
+NOTE: minimal branch length is reduced to 0.000000038953 for long alignment
+Checking for duplicate sequences: done in 0.108285 secs using 815.9% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 6.131 seconds
+
+NOTE: 4675 MB RAM (4 GB) is required!
+Estimate model parameters (epsilon = 0.500)
+1. Initial log-likelihood: -12885568.382
+2. Current log-likelihood: -11581213.355
+3. Current log-likelihood: -11394971.245
+4. Current log-likelihood: -11342162.926
+5. Current log-likelihood: -11341510.449
+6. Current log-likelihood: -11341506.124
+7. Current log-likelihood: -11341505.155
+8. Current log-likelihood: -11341504.530
+Optimal log-likelihood: -11341504.053
+Rate parameters:  A-C: 1.00173  A-G: 4.15607  A-T: 0.98156  C-G: 0.71171  C-T: 5.76775  G-T: 1.00000
+Base frequencies:  A: 0.255  C: 0.234  G: 0.258  T: 0.253
+Gamma shape alpha: 0.111
+Parameters optimization took 8 rounds (229.545 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 1.05498 secs using 872.5% CPU
+Computing ML distances took 1.136099 sec (of wall-clock time) 9.874614 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000129938 secs using 855.8% CPU
+Constructing RapidNJ tree: done in 0.00472713 secs using 844.1% CPU
+Computing RapidNJ tree took 0.005709 sec (of wall-clock time) 0.049106 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -11347482.052
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+
+Do NNI search on 2 best initial trees
+Estimate model parameters (epsilon = 0.500)
+BETTER TREE FOUND at iteration 1: -11338275.273
+Finish initializing candidate tree set (4)
+Current best tree score: -11338275.273 / CPU time: 153.290
+Number of iterations: 2
+TREE SEARCH COMPLETED AFTER 2 ITERATIONS / Time: 0h:7m:10s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.050)
+1. Initial log-likelihood: -11338275.273
+2. Current log-likelihood: -11338275.123
+3. Current log-likelihood: -11338275.000
+4. Current log-likelihood: -11338274.919
+5. Current log-likelihood: -11338274.851
+Optimal log-likelihood: -11338274.807
+Rate parameters:  A-C: 1.00166  A-G: 4.16359  A-T: 0.98094  C-G: 0.71037  C-T: 5.76371  G-T: 1.00000
+Base frequencies:  A: 0.255  C: 0.234  G: 0.258  T: 0.253
+Gamma shape alpha: 0.111
+Parameters optimization took 5 rounds (64.892 sec)
+BEST SCORE FOUND : -11338274.807
+Total tree length: 2.313
+
+Total number of iterations: 2
+CPU time used for tree search: 1230.516 sec (0h:20m:30s)
+Wall-clock time used for tree search: 153.293 sec (0h:2m:33s)
+Total CPU time used: 3893.102 sec (1h:4m:53s)
+Total wall-clock time used: 495.092 sec (0h:8m:15s)
+
+Analysis results written to: 
+  IQ-TREE report:                core_tree/core.iqtree
+  Maximum-likelihood tree:       core_tree/core.treefile
+  Likelihood distances:          core_tree/core.mldist
+  Screen log file:               core_tree/core.log
+
+Date and Time: Mon Dec 28 05:12:17 2026

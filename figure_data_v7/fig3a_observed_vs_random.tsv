@@ -1,0 +1,13 @@
+stratum	measure	n_events	observed_proportion	expected_mean	lo	hi	p_two_sided
+chromosomes	between_genes_both_persistent	1450	0.3634	0.6316	0.5674	0.7017	0.002
+chromosomes	between_genes_persistent_plus_accessory	1450	0.1697	0.0892	0.0498	0.1299	0.002
+chromosomes	between_genes_both_accessory	1450	0.4186	0.2161	0.1632	0.2683	0.002
+chromosomes	in_RGP_given_between	1450	0.5434	0.2301	0.1731	0.2857	0.002
+chr1	between_genes_both_persistent	808	0.479	0.7363	0.6344	0.8256	0.002
+chr1	between_genes_persistent_plus_accessory	808	0.1535	0.0665	0.0208	0.1263	0.006
+chr1	between_genes_both_accessory	808	0.2933	0.095	0.0357	0.1573	0.002
+chr1	in_RGP_given_between	808	0.3899	0.1039	0.0435	0.1667	0.002
+chr2	between_genes_both_persistent	642	0.2181	0.5424	0.4494	0.6364	0.002
+chr2	between_genes_persistent_plus_accessory	642	0.19	0.1072	0.0531	0.1681	0.016
+chr2	between_genes_both_accessory	642	0.5763	0.3207	0.2333	0.4112	0.002
+chr2	in_RGP_given_between	642	0.7368	0.3385	0.2475	0.431	0.002

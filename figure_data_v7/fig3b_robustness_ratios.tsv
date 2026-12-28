@@ -1,0 +1,39 @@
+g	lab	lvl	f	n_events	observed	expected	exp_lo	exp_hi	ratio
+Main analysis	PPanGGOLiN islands (RGPs)	99.9% ANI	junction_chronly_cluster_ANI99.9_excl_single_contig_results.tsv	1450	0.5434	0.2301	0.1731	0.2857	2.3615819209039546
+Main analysis	PPanGGOLiN islands (RGPs)	99.99% ANI	junction_chronly_cluster_ANI99.99_excl_single_contig_results.tsv	1893	0.6043	0.2309	0.1831	0.2814	2.6171502815071457
+How IS are counted	All IS, no collapsing	No ANI grouping	junction_chronly_all_excl_single_contig_results.tsv	3103	0.6784	0.2297	0.1912	0.268	2.9534175010883765
+How IS are counted	Interrupting IS removed	No ANI grouping	junction_chronly_nospan_excl_single_contig_results.tsv	2836	0.6611	0.2364	0.1968	0.2836	2.7965313028764807
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper101_results.tsv	1398	0.5358	0.2281	0.1675	0.2843	2.3489697501096014
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper102_results.tsv	1407	0.538	0.2299	0.1719	0.2914	2.340147890387125
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper103_results.tsv	1398	0.5351	0.2326	0.178	0.2947	2.3005159071367154
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper104_results.tsv	1403	0.5367	0.2282	0.1649	0.2979	2.3518843120070114
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper105_results.tsv	1393	0.5348	0.2317	0.1676	0.301	2.3081570996978855
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper106_results.tsv	1405	0.5367	0.2271	0.1724	0.2926	2.363276089828269
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper107_results.tsv	1396	0.5344	0.2302	0.1755	0.2849	2.321459600347524
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper108_results.tsv	1389	0.5342	0.2335	0.1777	0.2933	2.28779443254818
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper109_results.tsv	1404	0.5363	0.2289	0.175	0.2866	2.342944517256444
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper110_results.tsv	1400	0.5364	0.2342	0.1829	0.299	2.290350128095645
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper111_results.tsv	1396	0.5365	0.2298	0.171	0.2865	2.334638816362054
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper112_results.tsv	1397	0.5354	0.2306	0.173	0.2902	2.3217692974848223
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper113_results.tsv	1402	0.5364	0.2332	0.1728	0.2979	2.300171526586621
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper114_results.tsv	1411	0.5393	0.2268	0.1592	0.2924	2.3778659611992947
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper115_results.tsv	1396	0.5344	0.2275	0.1685	0.2888	2.349010989010989
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper116_results.tsv	1394	0.5352	0.2311	0.1827	0.291	2.3158805711813066
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper117_results.tsv	1397	0.5347	0.2278	0.1709	0.284	2.3472344161545213
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper118_results.tsv	1395	0.5341	0.2299	0.1684	0.2924	2.3231839930404523
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper119_results.tsv	1397	0.5347	0.2318	0.1667	0.3005	2.306729939603106
+How IS are counted	One genome per ANI group (20 draws)	No ANI grouping	junction_chronly_nospan_excl_single_contig_oneper120_results.tsv	1394	0.5344	0.2305	0.1602	0.2901	2.3184381778741865
+How IS are counted	One event per insertion site	99.9% ANI	junction_chronly_cluster_ANI99.9_excl_single_contig_site_results.tsv	985	0.5888	0.2412	0.1724	0.3121	2.441127694859038
+How IS are counted	Events from core tree (2 roots)	99.9% ANI	junction_chronly_cluster_ANI99.9_excl_single_contig_tree_results.tsv	1258	0.5628	0.2298	0.1649	0.2987	2.4490861618798956
+How IS are counted	Events from core tree (2 roots)	99.9% ANI	junction_chronly_cluster_ANI99.9_excl_single_contig_treeroot2_results.tsv	1258	0.5628	0.23	0.1687	0.2959	2.4469565217391303
+Island calling controls	IS genes removed from pangenome	99.9% ANI	junction_chronly_cluster_ANI99.9_excl_single_contig_noIS_results.tsv	1450	0.4641	0.2264	0.169	0.2798	2.0499116607773855
+Island calling controls	IS genes removed from pangenome	99.99% ANI	junction_chronly_cluster_ANI99.99_excl_single_contig_noIS_results.tsv	1893	0.523	0.228	0.1794	0.2782	2.293859649122807
+Island calling controls	Random genes removed (3 runs)	99.9% ANI	junction_chronly_cluster_ANI99.9_excl_single_contig_randgene101_results.tsv	1450	0.5421	0.2427	0.1875	0.3004	2.2336217552533992
+Island calling controls	Random genes removed (3 runs)	99.9% ANI	junction_chronly_cluster_ANI99.9_excl_single_contig_randgene102_results.tsv	1450	0.5434	0.2465	0.1907	0.301	2.2044624746450303
+Island calling controls	Random genes removed (3 runs)	99.9% ANI	junction_chronly_cluster_ANI99.9_excl_single_contig_randgene103_results.tsv	1450	0.5421	0.2421	0.186	0.2939	2.2391573729863694
+Island calling controls	Weak IS families left out	99.9% ANI	junction_chronly_cluster_ANI99.9_excl_single_contig_exweak_results.tsv	1346	0.5149	0.2242	0.1667	0.2873	2.2966101694915255
+Island calling controls	Weak IS families left out	99.99% ANI	junction_chronly_cluster_ANI99.99_excl_single_contig_exweak_results.tsv	1781	0.5845	0.2259	0.1715	0.2791	2.587428065515715
+Island definition	Composition islands	99.9% ANI	junction_chronly_cluster_ANI99.9_excl_single_contig_comp_results.tsv	1450	0.5193	0.2598	0.1965	0.3171	1.9988452655889146
+Island definition	Composition islands	99.99% ANI	junction_chronly_cluster_ANI99.99_excl_single_contig_comp_results.tsv	1893	0.5695	0.258	0.2031	0.3137	2.2073643410852712
+Island definition	IslandPath-DIMOB	99.9% ANI	junction_chronly_cluster_ANI99.9_excl_single_contig_isp_results.tsv	1450	0.3848	0.167	0.1163	0.2146	2.3041916167664667
+Island definition	IslandPath-DIMOB	99.99% ANI	junction_chronly_cluster_ANI99.99_excl_single_contig_isp_results.tsv	1893	0.4707	0.1781	0.1341	0.2273	2.6428972487366647
